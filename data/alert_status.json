@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-03T13:29:33Z",
-  "total_active": 543,
-  "hazard_types": 19,
-  "history_rows": 1560,
+  "updated": "2026-12-04T08:21:40Z",
+  "total_active": 411,
+  "hazard_types": 24,
+  "history_rows": 1561,
   "model_built": "2026-06-28T23:50:49Z",
   "model_coverage": [
     "2008-01-01T00:00Z",
@@ -20,86 +20,204 @@
       "wind": 3.52,
       "fire": 0,
       "heat": 0,
-      "winter": 0,
+      "winter": 1.2,
       "tropical": 0,
-      "coastal": 1.0
+      "coastal": 1.61
     },
-    "composite": 2.52
+    "composite": 3.33
   },
   "analogs": [
     {
-      "date": "2012-12-31",
-      "similarity": 0.999,
+      "date": "2023-01-01",
+      "similarity": 0.977,
       "peak": [
         [
           "Flood Warning",
+          22
+        ],
+        [
+          "Winter Storm Warning",
+          13
+        ],
+        [
+          "Wind Advisory",
+          9
+        ],
+        [
+          "Flash Flood Warning",
+          4
+        ]
+      ]
+    },
+    {
+      "date": "2017-01-20",
+      "similarity": 0.973,
+      "peak": [
+        [
+          "Flood Warning",
+          74
+        ],
+        [
+          "Winter Storm Warning",
+          15
+        ],
+        [
+          "Wind Advisory",
+          12
+        ],
+        [
+          "Flash Flood Warning",
+          9
+        ]
+      ]
+    },
+    {
+      "date": "2009-12-13",
+      "similarity": 0.972,
+      "peak": [
+        [
+          "Flood Warning",
+          50
+        ],
+        [
+          "Winter Storm Warning",
           17
         ],
         [
-          "Winter Storm Warning",
-          5
+          "Flash Flood Warning",
+          8
         ],
         [
           "Wind Advisory",
-          4
-        ],
-        [
-          "High Wind Warning",
-          2
-        ]
-      ]
-    },
-    {
-      "date": "2018-11-16",
-      "similarity": 0.997,
-      "peak": [
-        [
-          "Flood Warning",
-          81
-        ],
-        [
-          "Winter Storm Warning",
-          13
-        ],
-        [
-          "Wind Advisory",
-          7
-        ],
-        [
-          "High Wind Warning",
-          3
-        ]
-      ]
-    },
-    {
-      "date": "2023-01-17",
-      "similarity": 0.995,
-      "peak": [
-        [
-          "Flood Warning",
-          32
-        ],
-        [
-          "Winter Storm Warning",
-          13
-        ],
-        [
-          "Wind Advisory",
-          7
-        ],
-        [
-          "High Wind Warning",
-          2
+          6
         ]
       ]
     }
   ],
   "briefing": null,
   "states": {
+    "WY": {
+      "count": 23,
+      "typical": 1,
+      "surprise": 3.52,
+      "tier": "Extraordinary",
+      "record": true,
+      "top": [
+        [
+          "Winter Weather Advisory",
+          12
+        ],
+        [
+          "Winter Storm Warning",
+          7
+        ],
+        [
+          "Winter Storm Watch",
+          4
+        ]
+      ]
+    },
+    "MS": {
+      "count": 10,
+      "typical": 1,
+      "surprise": 1.23,
+      "tier": "Normal",
+      "record": false,
+      "top": [
+        [
+          "Flash Flood Warning",
+          6
+        ],
+        [
+          "Flood Advisory",
+          3
+        ],
+        [
+          "Severe Thunderstorm Warning",
+          1
+        ]
+      ]
+    },
+    "LA": {
+      "count": 4,
+      "typical": 2,
+      "surprise": 0.58,
+      "tier": "Normal",
+      "record": false,
+      "top": [
+        [
+          "Severe Thunderstorm Warning",
+          2
+        ],
+        [
+          "Flash Flood Warning",
+          1
+        ],
+        [
+          "Dense Fog Advisory",
+          1
+        ]
+      ]
+    },
+    "TN": {
+      "count": 2,
+      "typical": 1,
+      "surprise": 0.53,
+      "tier": "Normal",
+      "record": false,
+      "top": [
+        [
+          "Flood Advisory",
+          1
+        ],
+        [
+          "Wind Advisory",
+          1
+        ]
+      ]
+    },
+    "AR": {
+      "count": 3,
+      "typical": 1,
+      "surprise": 0.5,
+      "tier": "Normal",
+      "record": false,
+      "top": [
+        [
+          "Dense Fog Advisory",
+          2
+        ],
+        [
+          "Flood Advisory",
+          1
+        ]
+      ]
+    },
+    "CA": {
+      "count": 21,
+      "typical": 4,
+      "surprise": 1.65,
+      "tier": "Elevated",
+      "record": false,
+      "top": [
+        [
+          "Beach Hazards Statement",
+          4
+        ],
+        [
+          "Winter Weather Advisory",
+          4
+        ],
+        [
+          "Wind Advisory",
+          4
+        ]
+      ]
+    },
     "FL": {
-      "count": 12,
+      "count": 11,
       "typical": 3,
-      "surprise": 1.12,
+      "surprise": 1.08,
       "tier": "Normal",
       "record": false,
       "top": [
@@ -109,158 +227,78 @@
         ],
         [
           "Dense Fog Advisory",
-          3
+          4
         ],
         [
-          "Special Weather Statement",
-          2
+          "Rip Current Statement",
+          1
         ]
       ]
     },
-    "TX": {
+    "NE": {
       "count": 3,
-      "typical": 3,
-      "surprise": 0.0,
-      "tier": "Normal",
-      "record": false,
-      "top": [
-        [
-          "Special Weather Statement",
-          1
-        ],
-        [
-          "High Wind Warning",
-          1
-        ],
-        [
-          "Wind Advisory",
-          1
-        ]
-      ]
-    },
-    "LA": {
-      "count": 2,
-      "typical": 1,
-      "surprise": 0.42,
-      "tier": "Normal",
-      "record": false,
-      "top": [
-        [
-          "Special Weather Statement",
-          1
-        ],
-        [
-          "Wind Advisory",
-          1
-        ]
-      ]
-    },
-    "KS": {
-      "count": 1,
       "typical": 0,
-      "surprise": 0.48,
-      "tier": "Normal",
-      "record": false,
-      "top": [
-        [
-          "Special Weather Statement",
-          1
-        ]
-      ]
-    },
-    "CO": {
-      "count": 9,
-      "typical": 0,
-      "surprise": 2.0,
-      "tier": "Significant",
-      "record": false,
-      "top": [
-        [
-          "Winter Weather Advisory",
-          6
-        ],
-        [
-          "Winter Storm Warning",
-          2
-        ],
-        [
-          "Special Weather Statement",
-          1
-        ]
-      ]
-    },
-    "ND": {
-      "count": 2,
-      "typical": 0,
-      "surprise": 0.77,
+      "surprise": 0.72,
       "tier": "Normal",
       "record": false,
       "top": [
         [
           "Dense Fog Advisory",
           2
-        ]
-      ]
-    },
-    "CA": {
-      "count": 8,
-      "typical": 5,
-      "surprise": 0.6,
-      "tier": "Normal",
-      "record": false,
-      "top": [
-        [
-          "Coastal Flood Advisory",
-          2
         ],
         [
-          "Beach Hazards Statement",
-          2
-        ],
-        [
-          "Flood Warning",
+          "Winter Storm Watch",
           1
         ]
       ]
     },
-    "AK": {
-      "count": 8,
-      "typical": 3,
-      "surprise": 1.15,
-      "tier": "Normal",
+    "NV": {
+      "count": 4,
+      "typical": 0,
+      "surprise": 1.3,
+      "tier": "Elevated",
       "record": false,
       "top": [
         [
-          "Winter Weather Advisory",
+          "Winter Storm Warning",
           3
         ],
         [
-          "Wind Advisory",
-          2
-        ],
-        [
-          "Winter Storm Warning",
+          "Winter Weather Advisory",
           1
         ]
       ]
     },
-    "MN": {
-      "count": 2,
+    "IA": {
+      "count": 1,
       "typical": 0,
-      "surprise": 0.5,
+      "surprise": 0.44,
       "tier": "Normal",
       "record": false,
       "top": [
         [
-          "Special Weather Statement",
-          2
+          "Dense Fog Advisory",
+          1
+        ]
+      ]
+    },
+    "AL": {
+      "count": 1,
+      "typical": 1,
+      "surprise": 0.0,
+      "tier": "Normal",
+      "record": false,
+      "top": [
+        [
+          "Flood Advisory",
+          1
         ]
       ]
     },
     "AZ": {
-      "count": 8,
+      "count": 12,
       "typical": 0,
-      "surprise": 3.0,
+      "surprise": 3.1,
       "tier": "Extraordinary",
       "record": false,
       "top": [
@@ -269,61 +307,39 @@
           7
         ],
         [
+          "Freeze Watch",
+          4
+        ],
+        [
+          "Winter Weather Advisory",
+          1
+        ]
+      ]
+    },
+    "KY": {
+      "count": 1,
+      "typical": 0,
+      "surprise": 0.42,
+      "tier": "Normal",
+      "record": false,
+      "top": [
+        [
           "Flood Advisory",
           1
         ]
       ]
     },
-    "IL": {
-      "count": 2,
-      "typical": 1,
-      "surprise": 0.35,
-      "tier": "Normal",
-      "record": false,
-      "top": [
-        [
-          "Special Weather Statement",
-          2
-        ]
-      ]
-    },
-    "IA": {
-      "count": 2,
-      "typical": 0,
-      "surprise": 0.58,
-      "tier": "Normal",
-      "record": false,
-      "top": [
-        [
-          "Special Weather Statement",
-          2
-        ]
-      ]
-    },
-    "WY": {
-      "count": 7,
-      "typical": 1,
-      "surprise": 1.65,
-      "tier": "Elevated",
-      "record": false,
-      "top": [
-        [
-          "Winter Weather Advisory",
-          5
-        ],
-        [
-          "Winter Storm Watch",
-          2
-        ]
-      ]
-    },
     "OR": {
-      "count": 3,
+      "count": 7,
       "typical": 3,
-      "surprise": 0.0,
+      "surprise": 1.0,
       "tier": "Normal",
       "record": false,
       "top": [
+        [
+          "Dense Fog Advisory",
+          3
+        ],
         [
           "Winter Weather Advisory",
           2
@@ -334,40 +350,65 @@
         ]
       ]
     },
-    "WI": {
-      "count": 8,
-      "typical": 0,
-      "surprise": 1.53,
-      "tier": "Elevated",
-      "record": false,
-      "top": [
-        [
-          "Dense Fog Advisory",
-          5
-        ],
-        [
-          "Special Weather Statement",
-          3
-        ]
-      ]
-    },
-    "MI": {
-      "count": 1,
-      "typical": 1,
+    "WA": {
+      "count": 2,
+      "typical": 2,
       "surprise": 0.0,
       "tier": "Normal",
       "record": false,
       "top": [
         [
-          "Special Weather Statement",
+          "Dense Fog Advisory",
+          1
+        ],
+        [
+          "Beach Hazards Statement",
           1
         ]
       ]
     },
-    "SD": {
-      "count": 2,
+    "AK": {
+      "count": 9,
+      "typical": 3,
+      "surprise": 1.3,
+      "tier": "Elevated",
+      "record": false,
+      "top": [
+        [
+          "Wind Advisory",
+          4
+        ],
+        [
+          "Winter Weather Advisory",
+          2
+        ],
+        [
+          "Winter Storm Warning",
+          1
+        ]
+      ]
+    },
+    "CO": {
+      "count": 5,
       "typical": 0,
-      "surprise": 0.65,
+      "surprise": 1.0,
+      "tier": "Normal",
+      "record": false,
+      "top": [
+        [
+          "Winter Storm Watch",
+          3
+        ],
+        [
+          "Winter Weather Advisory",
+          2
+        ]
+      ]
+    },
+    "GA": {
+      "count": 2,
+      "typical": 1,
+      "surprise": 0.38,
       "tier": "Normal",
       "record": false,
       "top": [
@@ -378,112 +419,61 @@
       ]
     },
     "ID": {
-      "count": 6,
+      "count": 10,
       "typical": 1,
-      "surprise": 1.3,
-      "tier": "Elevated",
-      "record": false,
+      "surprise": 3.0,
+      "tier": "Extraordinary",
+      "record": true,
       "top": [
-        [
-          "Winter Storm Watch",
-          4
-        ],
         [
           "Winter Weather Advisory",
-          2
-        ]
-      ]
-    },
-    "WA": {
-      "count": 1,
-      "typical": 2,
-      "surprise": 0.0,
-      "tier": "Normal",
-      "record": false,
-      "top": [
-        [
-          "Coastal Flood Advisory",
-          1
-        ]
-      ]
-    },
-    "NV": {
-      "count": 3,
-      "typical": 0,
-      "surprise": 1.0,
-      "tier": "Normal",
-      "record": false,
-      "top": [
+          8
+        ],
         [
           "Winter Storm Warning",
           2
-        ],
-        [
-          "Winter Weather Advisory",
-          1
-        ]
-      ]
-    },
-    "MT": {
-      "count": 5,
-      "typical": 2,
-      "surprise": 0.83,
-      "tier": "Normal",
-      "record": false,
-      "top": [
-        [
-          "Winter Weather Advisory",
-          2
-        ],
-        [
-          "Winter Storm Watch",
-          2
-        ],
-        [
-          "Dense Fog Advisory",
-          1
         ]
       ]
     },
     "UT": {
-      "count": 2,
+      "count": 4,
       "typical": 0,
-      "surprise": 0.77,
-      "tier": "Normal",
+      "surprise": 1.65,
+      "tier": "Elevated",
       "record": false,
       "top": [
-        [
-          "Winter Storm Watch",
-          1
-        ],
         [
           "Winter Weather Advisory",
+          4
+        ]
+      ]
+    },
+    "TX": {
+      "count": 6,
+      "typical": 2,
+      "surprise": 0.58,
+      "tier": "Normal",
+      "record": false,
+      "top": [
+        [
+          "Dense Fog Advisory",
+          5
+        ],
+        [
+          "Flood Warning",
           1
         ]
       ]
     },
-    "NM": {
+    "OK": {
       "count": 1,
       "typical": 0,
-      "surprise": 0.53,
+      "surprise": 0.65,
       "tier": "Normal",
       "record": false,
       "top": [
         [
-          "High Wind Warning",
-          1
-        ]
-      ]
-    },
-    "HI": {
-      "count": 1,
-      "typical": 1,
-      "surprise": 0.0,
-      "tier": "Normal",
-      "record": false,
-      "top": [
-        [
-          "High Surf Advisory",
+          "Dense Fog Advisory",
           1
         ]
       ]
@@ -504,216 +494,301 @@
           1
         ]
       ]
+    },
+    "HI": {
+      "count": 1,
+      "typical": 1,
+      "surprise": 0.0,
+      "tier": "Normal",
+      "record": false,
+      "top": [
+        [
+          "High Surf Advisory",
+          1
+        ]
+      ]
+    },
+    "MT": {
+      "count": 7,
+      "typical": 2,
+      "surprise": 1.3,
+      "tier": "Elevated",
+      "record": false,
+      "top": [
+        [
+          "Winter Weather Advisory",
+          5
+        ],
+        [
+          "Winter Storm Warning",
+          2
+        ]
+      ]
     }
   },
   "hazards": {
     "Small Craft Advisory": {
-      "count": 241,
-      "expected": 32.91,
-      "typical_high": 67,
+      "count": 177,
+      "expected": 32.46,
+      "typical_high": 65,
       "record": true,
       "surprise": 3.52,
       "tier": "Extraordinary",
-      "delta_1h": 82,
-      "delta_6h": 82,
+      "delta_1h": -64,
+      "delta_6h": -64,
       "material": true
     },
     "Gale Warning": {
-      "count": 161,
-      "expected": 15.49,
-      "typical_high": 44,
+      "count": 41,
+      "expected": 15.08,
+      "typical_high": 40,
       "record": true,
       "surprise": 3.52,
       "tier": "Extraordinary",
-      "delta_1h": 76,
-      "delta_6h": 76,
-      "material": true
-    },
-    "Heavy Freezing Spray Warning": {
-      "count": 22,
-      "expected": 4.67,
-      "typical_high": 21,
-      "record": true,
-      "surprise": 3.52,
-      "tier": "Extraordinary",
-      "delta_1h": 8,
-      "delta_6h": 8,
+      "delta_1h": -120,
+      "delta_6h": -120,
       "material": true
     },
     "Winter Weather Advisory": {
-      "count": 22,
-      "expected": 9.46,
+      "count": 39,
+      "expected": 9.39,
       "typical_high": 49,
       "record": false,
-      "surprise": 1.06,
-      "tier": "Normal",
-      "delta_1h": 16,
-      "delta_6h": 16,
-      "material": true
-    },
-    "Brisk Wind Advisory": {
-      "count": 15,
-      "expected": 1.8,
-      "typical_high": 11,
-      "record": true,
-      "surprise": 3.52,
-      "tier": "Extraordinary",
-      "delta_1h": 8,
-      "delta_6h": 8,
+      "surprise": 2.53,
+      "tier": "Significant",
+      "delta_1h": 17,
+      "delta_6h": 17,
       "material": true
     },
     "Dense Fog Advisory": {
-      "count": 14,
-      "expected": 5.69,
-      "typical_high": 40,
+      "count": 24,
+      "expected": 4.01,
+      "typical_high": 37,
       "record": false,
-      "surprise": 0.94,
+      "surprise": 1.61,
+      "tier": "Elevated",
+      "delta_1h": 10,
+      "delta_6h": 10,
+      "material": true
+    },
+    "Winter Storm Warning": {
+      "count": 15,
+      "expected": 4.17,
+      "typical_high": 29,
+      "record": false,
+      "surprise": 1.2,
       "tier": "Normal",
-      "delta_1h": 6,
-      "delta_6h": 6,
+      "delta_1h": 10,
+      "delta_6h": 10,
       "material": true
     },
     "Flood Warning": {
-      "count": 14,
-      "expected": 20.08,
-      "typical_high": 456,
+      "count": 15,
+      "expected": 20.26,
+      "typical_high": 449,
       "record": false,
-      "surprise": 0.35,
+      "surprise": 0.36,
       "tier": "Normal",
-      "delta_1h": 4,
-      "delta_6h": 4,
+      "delta_1h": 1,
+      "delta_6h": 1,
       "material": false
     },
-    "Special Weather Statement": {
+    "Brisk Wind Advisory": {
       "count": 12,
-      "expected": null,
-      "typical_high": null,
+      "expected": 1.75,
+      "typical_high": 10,
+      "record": true,
+      "surprise": 3.52,
+      "tier": "Extraordinary",
+      "delta_1h": -3,
+      "delta_6h": -3,
+      "material": true
+    },
+    "Heavy Freezing Spray Warning": {
+      "count": 11,
+      "expected": 4.52,
+      "typical_high": 20,
       "record": false,
-      "surprise": null,
-      "tier": "Unmodeled",
-      "delta_1h": 7,
-      "delta_6h": 7,
+      "surprise": 1.53,
+      "tier": "Elevated",
+      "delta_1h": -11,
+      "delta_6h": -11,
+      "material": true
+    },
+    "Wind Advisory": {
+      "count": 9,
+      "expected": 3.76,
+      "typical_high": 39,
+      "record": false,
+      "surprise": 1.0,
+      "tier": "Normal",
+      "delta_1h": 6,
+      "delta_6h": 6,
       "material": false
     },
     "Winter Storm Watch": {
-      "count": 9,
-      "expected": 0.03,
+      "count": 8,
+      "expected": 0.02,
       "typical_high": 5,
       "record": true,
       "surprise": 3.52,
       "tier": "Extraordinary",
-      "delta_1h": 7,
-      "delta_6h": 7,
+      "delta_1h": -1,
+      "delta_6h": -1,
       "material": true
     },
-    "Hazardous Seas Warning": {
+    "Storm Warning": {
+      "count": 8,
+      "expected": 2.38,
+      "typical_high": 18,
+      "record": false,
+      "surprise": 1.3,
+      "tier": "Elevated",
+      "delta_1h": 8,
+      "delta_6h": 8,
+      "material": true
+    },
+    "Flash Flood Warning": {
       "count": 7,
-      "expected": 0.36,
+      "expected": 0.38,
+      "typical_high": 28,
+      "record": false,
+      "surprise": 1.77,
+      "tier": "Elevated",
+      "delta_1h": 7,
+      "delta_6h": 7,
+      "material": false
+    },
+    "Hazardous Seas Warning": {
+      "count": 6,
+      "expected": 0.38,
       "typical_high": 4,
       "record": true,
       "surprise": 3.52,
       "tier": "Extraordinary",
-      "delta_1h": 6,
-      "delta_6h": 6,
+      "delta_1h": -1,
+      "delta_6h": -1,
       "material": true
     },
-    "Winter Storm Warning": {
-      "count": 5,
-      "expected": 4.09,
-      "typical_high": 26,
+    "High Surf Advisory": {
+      "count": 6,
+      "expected": 1.84,
+      "typical_high": 10,
       "record": false,
-      "surprise": 0.38,
+      "surprise": 1.3,
+      "tier": "Elevated",
+      "delta_1h": 1,
+      "delta_6h": 1,
+      "material": true
+    },
+    "Flood Advisory": {
+      "count": 5,
+      "expected": 2.87,
+      "typical_high": 36,
+      "record": false,
+      "surprise": 0.48,
       "tier": "Normal",
-      "delta_1h": 4,
-      "delta_6h": 4,
+      "delta_1h": 3,
+      "delta_6h": 3,
       "material": false
     },
-    "High Surf Advisory": {
+    "Beach Hazards Statement": {
       "count": 5,
-      "expected": 1.84,
-      "typical_high": 11,
+      "expected": null,
+      "typical_high": null,
       "record": false,
-      "surprise": 1.0,
-      "tier": "Normal",
-      "delta_1h": -4,
-      "delta_6h": -4,
+      "surprise": null,
+      "tier": "Unmodeled",
+      "delta_1h": 3,
+      "delta_6h": 3,
+      "material": false
+    },
+    "Freeze Watch": {
+      "count": 5,
+      "expected": 0.01,
+      "typical_high": 1,
+      "record": true,
+      "surprise": 3.52,
+      "tier": "Extraordinary",
+      "delta_1h": 5,
+      "delta_6h": 5,
+      "material": true
+    },
+    "Gale Watch": {
+      "count": 5,
+      "expected": 0.01,
+      "typical_high": 1,
+      "record": true,
+      "surprise": 3.52,
+      "tier": "Extraordinary",
+      "delta_1h": 5,
+      "delta_6h": 5,
       "material": true
     },
     "Coastal Flood Advisory": {
       "count": 4,
-      "expected": 0.82,
-      "typical_high": 11,
+      "expected": 0.53,
+      "typical_high": 9,
       "record": false,
-      "surprise": 1.3,
+      "surprise": 1.77,
       "tier": "Elevated",
-      "delta_1h": -1,
-      "delta_6h": -1,
+      "delta_1h": 0,
+      "delta_6h": 0,
       "material": false
     },
-    "Wind Advisory": {
+    "Severe Thunderstorm Warning": {
       "count": 3,
-      "expected": 4.06,
-      "typical_high": 38,
+      "expected": 0.32,
+      "typical_high": 33,
       "record": false,
-      "surprise": 0.0,
-      "tier": "Normal",
-      "delta_1h": -1,
-      "delta_6h": -1,
+      "surprise": 1.38,
+      "tier": "Elevated",
+      "delta_1h": 3,
+      "delta_6h": 3,
       "material": false
     },
-    "Flood Advisory": {
+    "Marine Weather Statement": {
       "count": 2,
-      "expected": 2.94,
-      "typical_high": 44,
+      "expected": null,
+      "typical_high": null,
       "record": false,
-      "surprise": 0.0,
-      "tier": "Normal",
-      "delta_1h": -1,
-      "delta_6h": -1,
+      "surprise": null,
+      "tier": "Unmodeled",
+      "delta_1h": 2,
+      "delta_6h": 2,
       "material": false
     },
     "Rip Current Statement": {
       "count": 2,
-      "expected": 1.77,
+      "expected": 1.61,
       "typical_high": 10,
       "record": false,
       "surprise": 0.48,
       "tier": "Normal",
-      "delta_1h": 1,
-      "delta_6h": 1,
+      "delta_1h": 0,
+      "delta_6h": 0,
       "material": false
     },
     "High Wind Warning": {
-      "count": 2,
-      "expected": 2.1,
+      "count": 1,
+      "expected": 1.89,
       "typical_high": 20,
       "record": false,
       "surprise": 0.0,
       "tier": "Normal",
-      "delta_1h": 1,
-      "delta_6h": 1,
-      "material": false
-    },
-    "Beach Hazards Statement": {
-      "count": 2,
-      "expected": null,
-      "typical_high": null,
-      "record": false,
-      "surprise": null,
-      "tier": "Unmodeled",
       "delta_1h": -1,
       "delta_6h": -1,
       "material": false
     },
-    "Air Quality Alert": {
+    "Cold Weather Advisory": {
       "count": 1,
-      "expected": null,
-      "typical_high": null,
+      "expected": 0.11,
+      "typical_high": 35,
       "record": false,
-      "surprise": null,
-      "tier": "Unmodeled",
-      "delta_1h": 0,
-      "delta_6h": 0,
+      "surprise": 1.15,
+      "tier": "Normal",
+      "delta_1h": 1,
+      "delta_6h": 1,
       "material": false
     }
   }
