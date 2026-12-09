@@ -1,14 +1,14 @@
 {
- "generated_utc": "2026-12-08T03:12Z",
+ "generated_utc": "2026-12-09T00:21Z",
  "method_version": "2.0",
- "headline": "7 active wildfires are burning uncontained in the US today. The most serious is the Aspen Acres Fire in CO, threatening 100 structures.",
+ "headline": "5 active wildfires are burning uncontained in the US today. The most serious is the Aspen Acres Fire in CO, threatening 100 structures.",
  "counts": {
-  "active_uncontained_fires": 7,
+  "active_uncontained_fires": 5,
   "trigger_regions": {
    "redflag": 2
   },
   "emerging_candidates": 0,
-  "new_ignitions_24h": 16
+  "new_ignitions_24h": 15
  },
  "active_threats": [
   {
@@ -42,7 +42,21 @@
      "distance_mi": 25.7
     }
    ],
-   "narrative": "The Aspen Acres Fire in Custer County, CO has burned 103,070 acres and is 96% contained. NIFC's incident team reports **100 structures threatened**. 1 personnel are assigned. A forecast wind read wasn't available for this fire today."
+   "narrative": "The Aspen Acres Fire in Custer County, CO has burned 103,070 acres and is 96% contained. NIFC's incident team reports **100 structures threatened**. 1 personnel are assigned. Winds are expected to stay comparatively light over the next 24 hours (gusts near 24 mph), which should limit further wind-driven spread for now. A wind shift is expected during the window \u2014 the kind of transition that is hardest for a 3 km forecast model to time and place precisely. Forecast wind direction (NW, blowing toward the SE) favors pushing the fire toward Colorado City CDP, 14 miles away.",
+   "wind": {
+    "threat_level": "BENIGN",
+    "mechanism": "PBL_TRANSIENT",
+    "windninja_applicability": "PARTIAL - snapshot before & after the shift; cannot model the transition",
+    "peak": {
+     "time": "2026-12-08T23:00",
+     "sustained_mph": 19.0,
+     "gust_mph": 23.9,
+     "dir_deg": 299,
+     "temp_c": -6.0,
+     "rh_pct": 22,
+     "min_rh_pct": 10
+    }
+   }
   },
   {
    "name": "Dugger",
@@ -75,66 +89,19 @@
      "distance_mi": 15.9
     }
    ],
-   "narrative": "The Dugger Fire in Cleburne County, AL has burned 567 acres and is 90% contained. NIFC's incident team reports **3 structures threatened**. 27 personnel are assigned. Winds are expected to stay comparatively light over the next 24 hours (gusts near 31 mph), which should limit further wind-driven spread for now. This is a sustained, terrain-channeled wind regime \u2014 the setup our WindNinja terrain downscaling is built to resolve. Forecast wind (W) is not currently aligned toward Piedmont city, the nearest community of size, 4 miles away.",
+   "narrative": "The Dugger Fire in Cleburne County, AL has burned 567 acres and is 90% contained. NIFC's incident team reports **3 structures threatened**. 27 personnel are assigned. Winds are expected to stay comparatively light over the next 24 hours (gusts near 21 mph), which should limit further wind-driven spread for now. This is a sustained, terrain-channeled wind regime \u2014 the setup our WindNinja terrain downscaling is built to resolve. Forecast wind (E) is not currently aligned toward Piedmont city, the nearest community of size, 4 miles away.",
    "wind": {
     "threat_level": "BENIGN",
     "mechanism": "SYNOPTIC_TERRAIN",
     "windninja_applicability": "HIGH  - core use case; downscale the sustained flow",
     "peak": {
-     "time": "2026-12-07T00:00",
-     "sustained_mph": 11.0,
-     "gust_mph": 30.6,
-     "dir_deg": 272,
-     "temp_c": 18.3,
-     "rh_pct": 81,
-     "min_rh_pct": 57
-    }
-   }
-  },
-  {
-   "name": "Grasshopper",
-   "state": "OR",
-   "county": "Wasco",
-   "acres": 93972,
-   "pct_contained": 98,
-   "structures_threatened": 0,
-   "personnel": 1,
-   "lat": 45.252967,
-   "lon": -121.51013299999998,
-   "mirrored": false,
-   "nearby_places": [
-    {
-     "n": "Mount Hood Villages CDP",
-     "st": "OR",
-     "pop": 5139,
-     "distance_mi": 23.9
-    },
-    {
-     "n": "Odell CDP",
-     "st": "OR",
-     "pop": 2666,
-     "distance_mi": 26.5
-    },
-    {
-     "n": "Chenoweth CDP",
-     "st": "OR",
-     "pop": 1543,
-     "distance_mi": 28.5
-    }
-   ],
-   "narrative": "The Grasshopper Fire in Wasco County, OR has burned 93,972 acres and is 98% contained. No structures are currently reported threatened, though Mount Hood Villages CDP (pop. 5,139) sits 24 miles away. 1 personnel are assigned. Winds are expected to stay comparatively light over the next 24 hours (gusts near 35 mph), which should limit further wind-driven spread for now. This is a sustained, terrain-channeled wind regime \u2014 the setup our WindNinja terrain downscaling is built to resolve. Forecast wind (W) is not currently aligned toward Mount Hood Villages CDP, the nearest community of size, 24 miles away.",
-   "wind": {
-    "threat_level": "BENIGN",
-    "mechanism": "SYNOPTIC_TERRAIN",
-    "windninja_applicability": "HIGH  - core use case; downscale the sustained flow",
-    "peak": {
-     "time": "2026-12-07T23:00",
-     "sustained_mph": 21.0,
-     "gust_mph": 34.7,
-     "dir_deg": 279,
-     "temp_c": 0.5,
-     "rh_pct": 84,
-     "min_rh_pct": 59
+     "time": "2026-12-08T09:00",
+     "sustained_mph": 6.3,
+     "gust_mph": 20.8,
+     "dir_deg": 89,
+     "temp_c": 7.9,
+     "rh_pct": 60,
+     "min_rh_pct": 29
     }
    }
   },
@@ -169,66 +136,19 @@
      "distance_mi": 7.3
     }
    ],
-   "narrative": "The Alper Fire in Kern County, CA has burned 105 acres and is 0% contained. Winds are expected to stay comparatively light over the next 24 hours (gusts near 23 mph), which should limit further wind-driven spread for now. This is a sustained, terrain-channeled wind regime \u2014 the setup our WindNinja terrain downscaling is built to resolve. Forecast wind direction (NE, blowing toward the SW) favors pushing the fire toward North Edwards CDP, 4 miles away.",
+   "narrative": "The Alper Fire in Kern County, CA has burned 105 acres and is 0% contained. Winds are expected to stay comparatively light over the next 24 hours (gusts near 13 mph), which should limit further wind-driven spread for now. This is a sustained, terrain-channeled wind regime \u2014 the setup our WindNinja terrain downscaling is built to resolve. Forecast wind direction (E, blowing toward the W) favors pushing the fire toward North Edwards CDP, 4 miles away.",
    "wind": {
     "threat_level": "BENIGN",
     "mechanism": "SYNOPTIC_TERRAIN",
     "windninja_applicability": "HIGH  - core use case; downscale the sustained flow",
     "peak": {
-     "time": "2026-12-07T14:00",
-     "sustained_mph": 13.9,
-     "gust_mph": 23.3,
-     "dir_deg": 41,
-     "temp_c": 13.5,
-     "rh_pct": 27,
-     "min_rh_pct": 25
-    }
-   }
-  },
-  {
-   "name": "South Creek",
-   "state": "FL",
-   "county": "Liberty",
-   "acres": 100,
-   "pct_contained": 0,
-   "structures_threatened": null,
-   "personnel": null,
-   "lat": 30.217,
-   "lon": -84.964833,
-   "mirrored": false,
-   "nearby_places": [
-    {
-     "n": "Bristol city",
-     "st": "FL",
-     "pop": 1249,
-     "distance_mi": 14.4
-    },
-    {
-     "n": "Wewahitchka city",
-     "st": "FL",
-     "pop": 1904,
-     "distance_mi": 14.9
-    },
-    {
-     "n": "Blountstown city",
-     "st": "FL",
-     "pop": 3077,
-     "distance_mi": 16.3
-    }
-   ],
-   "narrative": "The South Creek Fire in Liberty County, FL has burned 100 acres and is 0% contained. Winds are expected to stay comparatively light over the next 24 hours (gusts near 28 mph), which should limit further wind-driven spread for now. This is a sustained, terrain-channeled wind regime \u2014 the setup our WindNinja terrain downscaling is built to resolve. Forecast wind direction (SW, blowing toward the NE) favors pushing the fire toward Bristol city, 14 miles away.",
-   "wind": {
-    "threat_level": "BENIGN",
-    "mechanism": "SYNOPTIC_TERRAIN",
-    "windninja_applicability": "HIGH  - core use case; downscale the sustained flow",
-    "peak": {
-     "time": "2026-12-07T00:00",
-     "sustained_mph": 9.4,
-     "gust_mph": 28.2,
-     "dir_deg": 206,
-     "temp_c": 24.4,
-     "rh_pct": 94,
-     "min_rh_pct": 78
+     "time": "2026-12-08T15:00",
+     "sustained_mph": 8.3,
+     "gust_mph": 12.8,
+     "dir_deg": 76,
+     "temp_c": 15.6,
+     "rh_pct": 19,
+     "min_rh_pct": 19
     }
    }
   },
@@ -263,19 +183,19 @@
      "distance_mi": 15.7
     }
    ],
-   "narrative": "The Bee Haven (2) (24-06) Fire in Hamilton County, FL has burned 2,060 acres and is 90% contained. 41 personnel are assigned. Winds are expected to stay comparatively light over the next 24 hours (gusts near 27 mph), which should limit further wind-driven spread for now. This is a sustained, terrain-channeled wind regime \u2014 the setup our WindNinja terrain downscaling is built to resolve. Forecast wind (S) is not currently aligned toward Jasper city, the nearest community of size, 5 miles away.",
+   "narrative": "The Bee Haven (2) (24-06) Fire in Hamilton County, FL has burned 2,060 acres and is 90% contained. 41 personnel are assigned. Winds are expected to stay comparatively light over the next 24 hours (gusts near 18 mph), which should limit further wind-driven spread for now. This is a sustained, terrain-channeled wind regime \u2014 the setup our WindNinja terrain downscaling is built to resolve. Forecast wind direction (E, blowing toward the W) favors pushing the fire toward Jasper city, 5 miles away.",
    "wind": {
     "threat_level": "BENIGN",
     "mechanism": "SYNOPTIC_TERRAIN",
     "windninja_applicability": "HIGH  - core use case; downscale the sustained flow",
     "peak": {
-     "time": "2026-12-07T07:00",
-     "sustained_mph": 9.3,
-     "gust_mph": 26.6,
-     "dir_deg": 199,
-     "temp_c": 23.4,
-     "rh_pct": 93,
-     "min_rh_pct": 85
+     "time": "2026-12-08T22:00",
+     "sustained_mph": 6.7,
+     "gust_mph": 17.9,
+     "dir_deg": 86,
+     "temp_c": 16.2,
+     "rh_pct": 88,
+     "min_rh_pct": 55
     }
    }
   },
@@ -284,9 +204,9 @@
    "state": "NH",
    "county": "Coos",
    "acres": 821,
-   "pct_contained": 75,
+   "pct_contained": 99,
    "structures_threatened": null,
-   "personnel": 1,
+   "personnel": 2,
    "lat": 44.33058299999998,
    "lon": -71.031283,
    "mirrored": false,
@@ -310,178 +230,178 @@
      "distance_mi": 20.8
     }
    ],
-   "narrative": "The Wild River Fire in Coos County, NH has burned 821 acres and is 75% contained. 1 personnel are assigned. Winds are expected to stay comparatively light over the next 24 hours (gusts near 58 mph), which should limit further wind-driven spread for now. This is a sustained, terrain-channeled wind regime \u2014 the setup our WindNinja terrain downscaling is built to resolve. Forecast wind (NW) is not currently aligned toward Gorham CDP, the nearest community of size, 9 miles away.",
+   "narrative": "The Wild River Fire in Coos County, NH has burned 821 acres and is 99% contained. 2 personnel are assigned. Winds are expected to stay comparatively light over the next 24 hours (gusts near 50 mph), which should limit further wind-driven spread for now. This is a sustained, terrain-channeled wind regime \u2014 the setup our WindNinja terrain downscaling is built to resolve. Forecast wind (NW) is not currently aligned toward Gorham CDP, the nearest community of size, 9 miles away.",
    "wind": {
     "threat_level": "BENIGN",
     "mechanism": "SYNOPTIC_TERRAIN",
     "windninja_applicability": "HIGH  - core use case; downscale the sustained flow",
     "peak": {
-     "time": "2026-12-07T16:00",
-     "sustained_mph": 18.5,
-     "gust_mph": 57.7,
-     "dir_deg": 294,
-     "temp_c": 5.4,
-     "rh_pct": 64,
-     "min_rh_pct": 59
+     "time": "2026-12-08T00:00",
+     "sustained_mph": 20.5,
+     "gust_mph": 50.1,
+     "dir_deg": 307,
+     "temp_c": 0.4,
+     "rh_pct": 51,
+     "min_rh_pct": 46
     }
    }
   }
  ],
  "new_ignitions": [
   {
-   "name": "Cleveland 100375",
-   "state": "AR",
-   "county": "Cleveland",
-   "acres": 24,
-   "pct_contained": null,
-   "cause": "Undetermined (remarks required)",
-   "lat": 33.772606133630596,
-   "lon": -92.03890634131352,
-   "nearby_places": [
-    {
-     "n": "Warren city",
-     "st": "AR",
-     "pop": 5342,
-     "distance_mi": 11.2
-    },
-    {
-     "n": "Star City city",
-     "st": "AR",
-     "pop": 2234,
-     "distance_mi": 16.3
-    },
-    {
-     "n": "Monticello city",
-     "st": "AR",
-     "pop": 8320,
-     "distance_mi": 17.4
-    }
-   ],
-   "narrative": "A new fire, the Cleveland 100375 Fire, was just discovered in Cleveland County, AR within the last 24 hours. Currently 24.0 acres. It's 11 miles from Warren city (pop. 5,342). Cause: undetermined (remarks required). Too new for a full incident report or a structures-threatened count -- worth watching."
-  },
-  {
-   "name": "Red River 0342",
+   "name": "Bowie 0352",
    "state": "TX",
-   "county": "Red River",
-   "acres": 11,
+   "county": "Bowie",
+   "acres": 23,
    "pct_contained": 100,
-   "cause": "Equipment and vehicle use",
-   "lat": 33.64222820614228,
-   "lon": -94.85000707744733,
+   "cause": "Debris and open burning",
+   "lat": 33.35685593984355,
+   "lon": -94.65647700923091,
    "nearby_places": [
-    {
-     "n": "Clarksville city",
-     "st": "TX",
-     "pop": 2864,
-     "distance_mi": 12.1
-    },
     {
      "n": "De Kalb city",
      "st": "TX",
      "pop": 1702,
-     "distance_mi": 16.4
-    },
-    {
-     "n": "Idabel city",
-     "st": "OK",
-     "pop": 6959,
-     "distance_mi": 18.4
-    }
-   ],
-   "narrative": "A new fire, the Red River 0342 Fire, was just discovered in Red River County, TX within the last 24 hours. Currently 11.0 acres, 100% contained. It's 12 miles from Clarksville city (pop. 2,864). Cause: equipment and vehicle use. Too new for a full incident report or a structures-threatened count -- worth watching."
-  },
-  {
-   "name": "Cass 0343",
-   "state": "TX",
-   "county": "Cass",
-   "acres": 3,
-   "pct_contained": 100,
-   "cause": "Other causes",
-   "lat": 33.10653924018597,
-   "lon": -94.21647354906234,
-   "nearby_places": [
-    {
-     "n": "Atlanta city",
-     "st": "TX",
-     "pop": 5434,
-     "distance_mi": 2.9
-    },
-    {
-     "n": "Queen City city",
-     "st": "TX",
-     "pop": 1403,
-     "distance_mi": 4.7
-    },
-    {
-     "n": "Linden city",
-     "st": "TX",
-     "pop": 1742,
      "distance_mi": 10.7
+    },
+    {
+     "n": "Naples city",
+     "st": "TX",
+     "pop": 1337,
+     "distance_mi": 10.8
+    },
+    {
+     "n": "Omaha city",
+     "st": "TX",
+     "pop": 1179,
+     "distance_mi": 12.9
     }
    ],
-   "narrative": "A new fire, the Cass 0343 Fire, was just discovered in Cass County, TX within the last 24 hours. Currently 3.0 acres, 100% contained. It's 3 miles from Atlanta city (pop. 5,434). Cause: other causes. Too new for a full incident report or a structures-threatened count -- worth watching."
+   "narrative": "A new fire, the Bowie 0352 Fire, was just discovered in Bowie County, TX within the last 24 hours. Currently 23.0 acres, 100% contained. It's 11 miles from De Kalb city (pop. 1,702). Cause: debris and open burning. Too new for a full incident report or a structures-threatened count -- worth watching."
   },
   {
-   "name": "Garland 500322",
+   "name": "Miller 400372",
    "state": "AR",
-   "county": "Garland",
-   "acres": 2,
+   "county": "Miller",
+   "acres": 8,
    "pct_contained": null,
    "cause": "Undetermined (remarks required)",
-   "lat": 34.61080608456664,
-   "lon": -92.99984726232506,
+   "lat": 33.32189596643719,
+   "lon": -93.88109680400554,
    "nearby_places": [
     {
-     "n": "Hot Springs Village CDP",
+     "n": "Genoa CDP",
      "st": "AR",
-     "pop": 16509,
-     "distance_mi": 3.7
+     "pop": 1008,
+     "distance_mi": 3.8
     },
     {
-     "n": "Hot Springs city",
+     "n": "Texarkana city",
      "st": "AR",
-     "pop": 38023,
-     "distance_mi": 8.9
+     "pop": 29343,
+     "distance_mi": 10.0
     },
     {
-     "n": "Piney CDP",
-     "st": "AR",
-     "pop": 4485,
-     "distance_mi": 11.1
+     "n": "Texarkana city",
+     "st": "TX",
+     "pop": 36039,
+     "distance_mi": 15.0
     }
    ],
-   "narrative": "A new fire, the Garland 500322 Fire, was just discovered in Garland County, AR within the last 24 hours. Currently 2.0 acres. It's 4 miles from Hot Springs Village CDP (pop. 16,509). Cause: undetermined (remarks required). Too new for a full incident report or a structures-threatened count -- worth watching."
+   "narrative": "A new fire, the Miller 400372 Fire, was just discovered in Miller County, AR within the last 24 hours. Currently 8.0 acres. It's 4 miles from Genoa CDP (pop. 1,008). Cause: undetermined (remarks required). Too new for a full incident report or a structures-threatened count -- worth watching."
   },
   {
-   "name": "Marsh",
-   "state": "AZ",
-   "county": "Yuma",
-   "acres": 0.2,
+   "name": "Red Barn",
+   "state": "OK",
+   "county": "Garvin",
+   "acres": 1.7,
    "pct_contained": null,
    "cause": null,
-   "lat": 32.86972191763092,
-   "lon": -114.45331142868211,
+   "lat": 34.78139509955655,
+   "lon": -96.9713967003633,
    "nearby_places": [
     {
-     "n": "Fortuna Foothills CDP",
-     "st": "AZ",
-     "pop": 28227,
-     "distance_mi": 14.7
+     "n": "Stratford town",
+     "st": "OK",
+     "pop": 1298,
+     "distance_mi": 1.1
     },
     {
-     "n": "Avenue B and C CDP",
-     "st": "AZ",
-     "pop": 3831,
-     "distance_mi": 15.9
+     "n": "Wynnewood city",
+     "st": "OK",
+     "pop": 1705,
+     "distance_mi": 14.5
     },
     {
-     "n": "Wellton town",
-     "st": "AZ",
-     "pop": 2470,
-     "distance_mi": 21.1
+     "n": "Latta CDP",
+     "st": "OK",
+     "pop": 1413,
+     "distance_mi": 15.0
     }
    ],
-   "narrative": "A new fire, the Marsh Fire, was just discovered in Yuma County, AZ within the last 24 hours. Currently 0.2 acres. It's 15 miles from Fortuna Foothills CDP (pop. 28,227). Too new for a full incident report or a structures-threatened count -- worth watching."
+   "narrative": "A new fire, the Red Barn Fire, was just discovered in Garvin County, OK within the last 24 hours. Currently 1.7 acres. It's 1 miles from Stratford town (pop. 1,298). Too new for a full incident report or a structures-threatened count -- worth watching."
+  },
+  {
+   "name": "Jefferson 376",
+   "state": "AR",
+   "county": "Jefferson",
+   "acres": 1,
+   "pct_contained": null,
+   "cause": null,
+   "lat": 34.26196272627106,
+   "lon": -92.12076163390361,
+   "nearby_places": [
+    {
+     "n": "White Hall city",
+     "st": "AR",
+     "pop": 5520,
+     "distance_mi": 1.5
+    },
+    {
+     "n": "Sulphur Springs CDP",
+     "st": "AR",
+     "pop": 1035,
+     "distance_mi": 6.3
+    },
+    {
+     "n": "Pine Bluff city",
+     "st": "AR",
+     "pop": 40436,
+     "distance_mi": 6.8
+    }
+   ],
+   "narrative": "A new fire, the Jefferson 376 Fire, was just discovered in Jefferson County, AR within the last 24 hours. Currently 1.0 acres. It's 1 miles from White Hall city (pop. 5,520). Too new for a full incident report or a structures-threatened count -- worth watching."
+  },
+  {
+   "name": "Hollow",
+   "state": "CA",
+   "county": "Nevada",
+   "acres": 0.5,
+   "pct_contained": null,
+   "cause": null,
+   "lat": 39.14392116718731,
+   "lon": -120.97299816032728,
+   "nearby_places": [
+    {
+     "n": "Colfax city",
+     "st": "CA",
+     "pop": 2095,
+     "distance_mi": 3.6
+    },
+    {
+     "n": "Alta Sierra CDP",
+     "st": "CA",
+     "pop": 7061,
+     "distance_mi": 4.3
+    },
+    {
+     "n": "Grass Valley city",
+     "st": "CA",
+     "pop": 14126,
+     "distance_mi": 6.8
+    }
+   ],
+   "narrative": "A new fire, the Hollow Fire, was just discovered in Nevada County, CA within the last 24 hours. Currently 0.5 acres. It's 4 miles from Colfax city (pop. 2,095). Too new for a full incident report or a structures-threatened count -- worth watching."
   }
  ],
  "emerging_conditions": []
