@@ -1,8 +1,8 @@
 {
-  "checked_utc": "2026-12-11T15:41:27.629Z",
-  "url": "https://aphilp1.github.io/stormwatch-live/weather-alerts.html?ci=1797003685",
+  "checked_utc": "2026-12-12T09:53:35.010Z",
+  "url": "https://aphilp1.github.io/stormwatch-live/weather-alerts.html?ci=1797069212",
   "layers_total": 50,
-  "layers_ok": 42,
+  "layers_ok": 41,
   "layers_no_note": 4,
   "layers_zoom_gated": 1,
   "layers_skipped": 2,
@@ -13,239 +13,254 @@
     }
   ],
   "local_server_up": false,
-  "data_failures": [],
-  "code_errors": [],
+  "data_failures": [
+    {
+      "layer": "lyr-wind-rh-outlook",
+      "note": "unavailable",
+      "status": "fail"
+    }
+  ],
+  "code_errors": [
+    {
+      "step": "national toggle ON: lyr-fwx-d2",
+      "text": "Access to fetch at 'https://mapservices.weather.noaa.gov/vector/rest/services/fire_weather/SPC_firewx/MapServer/4/query?where=1%3D1&outFields=dn,valid,expire&f=geojson' from origin 'https://aphilp1.github.io' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the "
+    },
+    {
+      "step": "national toggle ON: lyr-wind-rh-outlook",
+      "text": "Access to fetch at 'https://mapservices.weather.noaa.gov/vector/rest/services/fire_weather/SPC_firewx/MapServer/8/query?where=1%3D1&outFields=dn,label,valid,expire&f=geojson' from origin 'https://aphilp1.github.io' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present o"
+    }
+  ],
   "layers": [
     {
       "layer": "lyr-alerts",
       "pass": "national",
       "status": "no-note",
       "note": null,
-      "ms": 714
+      "ms": 790
     },
     {
       "layer": "lyr-tor-warn",
       "pass": "national",
       "status": "ok",
       "note": "none active",
-      "ms": 1091
+      "ms": 1294
     },
     {
       "layer": "lyr-tor-watch",
       "pass": "national",
       "status": "ok",
       "note": "none active",
-      "ms": 1363
+      "ms": 1247
     },
     {
       "layer": "lyr-svr-tstm",
       "pass": "national",
       "status": "ok",
       "note": "none active",
-      "ms": 1168
+      "ms": 1346
     },
     {
       "layer": "lyr-flf-warn",
       "pass": "national",
       "status": "ok",
       "note": "none active",
-      "ms": 1536
+      "ms": 1267
     },
     {
       "layer": "lyr-win-stm",
       "pass": "national",
       "status": "ok",
       "note": "10 active",
-      "ms": 1264
+      "ms": 792
     },
     {
       "layer": "lyr-blizz",
       "pass": "national",
       "status": "ok",
       "note": "none active",
-      "ms": 1410
+      "ms": 1160
     },
     {
       "layer": "lyr-red-flag-alrt",
       "pass": "national",
       "status": "ok",
       "note": "none active",
-      "ms": 767
+      "ms": 1334
     },
     {
       "layer": "lyr-other-alv",
       "pass": "national",
       "status": "ok",
-      "note": "531 active",
-      "ms": 3612
+      "note": "485 active",
+      "ms": 2820
     },
     {
       "layer": "lyr-radar",
       "pass": "national",
       "status": "ok",
       "note": "13 frames",
-      "ms": 704
+      "ms": 2996
     },
     {
       "layer": "lyr-sat",
       "pass": "national",
       "status": "ok",
       "note": "~5 min delay",
-      "ms": 2216
+      "ms": 2511
     },
     {
       "layer": "lyr-goescolor",
       "pass": "national",
       "status": "ok",
       "note": "live",
-      "ms": 711
+      "ms": 2408
     },
     {
       "layer": "lyr-hrrr",
       "pass": "national",
       "status": "ok",
       "note": "3km · 18h fcst",
-      "ms": 716
+      "ms": 2449
     },
     {
       "layer": "lyr-spc1",
       "pass": "national",
       "status": "ok",
-      "note": "1 zones",
-      "ms": 703
+      "note": "2 zones",
+      "ms": 704
     },
     {
       "layer": "lyr-spc2",
       "pass": "national",
       "status": "ok",
-      "note": "2 zones",
-      "ms": 702
+      "note": "3 zones",
+      "ms": 704
     },
     {
       "layer": "lyr-mcd",
       "pass": "national",
       "status": "ok",
       "note": "1 active",
-      "ms": 705
+      "ms": 706
     },
     {
       "layer": "lyr-lsr",
       "pass": "national",
       "status": "ok",
-      "note": "36 reports",
-      "ms": 707
+      "note": "2 reports",
+      "ms": 705
     },
     {
       "layer": "lyr-fim",
       "pass": "national",
       "status": "ok",
-      "note": "15 / 210 gauges",
-      "ms": 703
+      "note": "30 / 210 gauges",
+      "ms": 704
     },
     {
       "layer": "lyr-usgs",
       "pass": "national",
       "status": "ok",
       "note": "5000 gauges",
-      "ms": 1711
+      "ms": 2232
     },
     {
       "layer": "lyr-usgsflow",
       "pass": "national",
       "status": "ok",
       "note": "9993 gauges",
-      "ms": 1709
+      "ms": 1708
     },
     {
       "layer": "lyr-mrms",
       "pass": "national",
       "status": "ok",
       "note": "24h accumulation",
-      "ms": 709
+      "ms": 710
     },
     {
       "layer": "lyr-ero",
       "pass": "national",
       "status": "ok",
-      "note": "none issued",
-      "ms": 709
+      "note": "2 zones",
+      "ms": 707
     },
     {
       "layer": "lyr-fema",
       "pass": "zoom14",
       "status": "zoom-gated",
       "note": "zoom 14+ to see zones",
-      "ms": 717
+      "ms": 711
     },
     {
       "layer": "lyr-nhd",
       "pass": "zoom10",
       "status": "degraded",
       "note": "reference tiles · no detailed lines · retrying",
-      "ms": 26842
+      "ms": 26877
     },
     {
       "layer": "lyr-winds",
       "pass": "zoom10",
       "status": "ok",
-      "note": "8 stations",
-      "ms": 735
+      "note": "12 stations",
+      "ms": 742
     },
     {
       "layer": "lyr-windflow",
       "pass": "national",
       "status": "ok",
       "note": "live · from station obs",
-      "ms": 726
+      "ms": 725
     },
     {
       "layer": "lyr-fire-incidents",
       "pass": "national",
       "status": "ok",
-      "note": "184 fires · 4 major",
-      "ms": 705
+      "note": "188 fires · 4 major",
+      "ms": 713
     },
     {
       "layer": "lyr-fire-perimeters",
       "pass": "national",
       "status": "ok",
-      "note": "521 active perimeters",
-      "ms": 3967
+      "note": "519 active perimeters",
+      "ms": 3374
     },
     {
       "layer": "lyr-daily-perims",
       "pass": "national",
       "status": "ok",
-      "note": "323 fresh shapes",
-      "ms": 1206
+      "note": "252 fresh shapes",
+      "ms": 1213
     },
     {
       "layer": "lyr-smoke",
       "pass": "national",
       "status": "ok",
       "note": "1000 detections",
-      "ms": 705
+      "ms": 703
     },
     {
       "layer": "lyr-hms-smoke",
       "pass": "national",
       "status": "no-note",
       "note": null,
-      "ms": 708
+      "ms": 707
     },
     {
       "layer": "lyr-naqfc-smoke",
       "pass": "national",
       "status": "no-note",
       "note": null,
-      "ms": 708
+      "ms": 709
     },
     {
       "layer": "lyr-airnow",
       "pass": "national",
       "status": "skipped",
       "note": "local only",
-      "ms": 703
+      "ms": 704
     },
     {
       "layer": "lyr-red-flag",
@@ -259,63 +274,63 @@
       "pass": "national",
       "status": "ok",
       "note": "none active",
-      "ms": 705
+      "ms": 711
     },
     {
       "layer": "lyr-psp",
       "pass": "national",
       "status": "ok",
-      "note": "Day 1 · Dec 11 · no risk areas",
-      "ms": 8240
+      "note": "none issued",
+      "ms": 5222
     },
     {
       "layer": "lyr-watchlist",
       "pass": "national",
       "status": "ok",
       "note": "8 active · 5 new · 0 watching",
-      "ms": 705
+      "ms": 716
     },
     {
       "layer": "lyr-fire-probe",
       "pass": "national",
       "status": "ok",
       "note": "click the map",
-      "ms": 704
+      "ms": 706
     },
     {
       "layer": "lyr-fwx-d1",
       "pass": "national",
       "status": "ok",
       "note": "none issued",
-      "ms": 711
+      "ms": 712
     },
     {
       "layer": "lyr-fwx-d2",
       "pass": "national",
       "status": "ok",
       "note": "none issued",
-      "ms": 705
+      "ms": 1710
     },
     {
       "layer": "lyr-kbdi",
       "pass": "national",
       "status": "ok",
       "note": "daily · CONUS",
-      "ms": 730
+      "ms": 708
     },
     {
       "layer": "lyr-windninja",
       "pass": "national",
       "status": "skipped",
       "note": "local only",
-      "ms": 707
+      "ms": 710
     },
     {
       "layer": "lyr-lightning",
       "pass": "national",
       "status": "ok",
-      "note": "15:15Z–15:30Z",
-      "ms": 711
+      "note": "09:30Z–09:45Z",
+      "ms": 710
     },
     {
       "layer": "lyr-dry-ltg-outlook",
@@ -327,8 +342,8 @@
     {
       "layer": "lyr-wind-rh-outlook",
       "pass": "national",
-      "status": "ok",
-      "note": "none issued",
+      "status": "fail",
+      "note": "unavailable",
       "ms": 705
     },
     {
@@ -336,7 +351,7 @@
       "pass": "national",
       "status": "no-note",
       "note": null,
-      "ms": 710
+      "ms": 705
     },
     {
       "layer": "lyr-raws",
@@ -349,22 +364,22 @@
       "layer": "lyr-metar",
       "pass": "national",
       "status": "ok",
-      "note": "4609 stations",
-      "ms": 705
+      "note": "3937 stations",
+      "ms": 704
     },
     {
       "layer": "lyr-montana",
       "pass": "national",
       "status": "ok",
       "note": "253 stations",
-      "ms": 1207
+      "ms": 1208
     },
     {
       "layer": "lyr-dry-ltg",
       "pass": "national",
       "status": "ok",
       "note": "1,296 strikes",
-      "ms": 708
+      "ms": 713
     }
   ]
 }
