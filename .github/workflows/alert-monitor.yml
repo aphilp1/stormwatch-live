@@ -49,5 +49,6 @@ jobs:
             echo "No changes to commit."
           else
             git commit -m "Alert monitor snapshot ($(date -u +%Y-%m-%dT%H:%MZ))"
+            git pull --rebase   # another job may have pushed meanwhile
             git push
           fi

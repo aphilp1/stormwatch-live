@@ -40,9 +40,15 @@ jobs:
         id: test
         continue-on-error: true
         run: |
-          node Storm_info/smoketest_layers.js \
-            "https://aphilp1.github.io/stormwatch-live/weather-alerts.html?ci=$(date -u +%s)" \
-            --out data/layer_test.json
+          # Outside weather services drop single requests, which failed 5 of 23 runs to 2026-12-22.
+          # Only a failure that is still there on a second pass two minutes later counts.
+          for i in 1 2; do
+            node Storm_info/smoketest_layers.js \
+              "https://aphilp1.github.io/stormwatch-live/weather-alerts.html?ci=$(date -u +%s)" \
+              --out data/layer_test.json && exit 0
+            if [ "$i" = 1 ]; then echo "First pass failed; retrying in 2 minutes"; sleep 120; fi
+          done
+          exit 1
 
       - name: Commit result
         run: |
