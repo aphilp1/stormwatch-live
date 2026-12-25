@@ -1,9 +1,9 @@
 {
- "generated_utc": "2026-12-24T19:41Z",
+ "generated_utc": "2026-12-25T19:29Z",
  "method_version": "2.0",
- "headline": "12 active wildfires are burning uncontained in the US today. The most serious is the Aspen Acres Fire in CO, threatening 100 structures.",
+ "headline": "11 active wildfires are burning uncontained in the US today. The most serious is the Aspen Acres Fire in CO, threatening 100 structures.",
  "counts": {
-  "active_uncontained_fires": 12,
+  "active_uncontained_fires": 11,
   "trigger_regions": {
    "spc": 1,
    "psp": 4
@@ -43,19 +43,19 @@
      "distance_mi": 25.7
     }
    ],
-   "narrative": "The Aspen Acres Fire in Custer County, CO has burned 103,070 acres and is 96% contained. NIFC's incident team reports **100 structures threatened**. 1 personnel are assigned. Forecast winds will be locally gusty (up to 48 mph, sustained near 26) with humidity as low as 25%. This is a sustained, terrain-channeled wind regime \u2014 the setup our WindNinja terrain downscaling is built to resolve. Forecast wind direction (NW, blowing toward the SE) favors pushing the fire toward Colorado City CDP, 14 miles away.",
+   "narrative": "The Aspen Acres Fire in Custer County, CO has burned 103,070 acres and is 96% contained. NIFC's incident team reports **100 structures threatened**. 1 personnel are assigned. Forecast winds will be locally gusty (up to 36 mph, sustained near 20) with humidity as low as 23%. A wind shift is expected during the window \u2014 the kind of transition that is hardest for a 3 km forecast model to time and place precisely. Forecast wind direction (W, blowing toward the E) favors pushing the fire toward Colorado City CDP, 14 miles away.",
    "wind": {
     "threat_level": "ELEVATED",
-    "mechanism": "SYNOPTIC_TERRAIN",
-    "windninja_applicability": "HIGH  - core use case; downscale the sustained flow",
+    "mechanism": "PBL_TRANSIENT",
+    "windninja_applicability": "PARTIAL - snapshot before & after the shift; cannot model the transition",
     "peak": {
-     "time": "2026-12-24T10:00",
-     "sustained_mph": 26.0,
-     "gust_mph": 47.9,
-     "dir_deg": 294,
-     "temp_c": -5.6,
-     "rh_pct": 30,
-     "min_rh_pct": 25
+     "time": "2026-12-25T17:00",
+     "sustained_mph": 19.9,
+     "gust_mph": 36.2,
+     "dir_deg": 258,
+     "temp_c": -0.8,
+     "rh_pct": 26,
+     "min_rh_pct": 23
     }
    }
   },
@@ -90,19 +90,19 @@
      "distance_mi": 27.4
     }
    ],
-   "narrative": "The 5-3 Fire in Inyo County, CA has burned 1,964 acres and is 0% contained. No structures are currently reported threatened, though Big Pine CDP (pop. 1,464) sits 12 miles away. Winds are expected to stay comparatively light over the next 24 hours (gusts near 23 mph), which should limit further wind-driven spread for now. This is a sustained, terrain-channeled wind regime \u2014 the setup our WindNinja terrain downscaling is built to resolve. Forecast wind (SE) is not currently aligned toward Big Pine CDP, the nearest community of size, 12 miles away.",
+   "narrative": "The 5-3 Fire in Inyo County, CA has burned 1,964 acres and is 0% contained. No structures are currently reported threatened, though Big Pine CDP (pop. 1,464) sits 12 miles away. Winds are expected to stay comparatively light over the next 24 hours (gusts near 24 mph), which should limit further wind-driven spread for now. A wind shift is expected during the window \u2014 the kind of transition that is hardest for a 3 km forecast model to time and place precisely. Forecast wind (E) is not currently aligned toward Big Pine CDP, the nearest community of size, 12 miles away.",
    "wind": {
     "threat_level": "BENIGN",
-    "mechanism": "SYNOPTIC_TERRAIN",
-    "windninja_applicability": "HIGH  - core use case; downscale the sustained flow",
+    "mechanism": "PBL_TRANSIENT",
+    "windninja_applicability": "PARTIAL - snapshot before & after the shift; cannot model the transition",
     "peak": {
-     "time": "2026-12-24T22:00",
-     "sustained_mph": 12.0,
-     "gust_mph": 22.6,
-     "dir_deg": 122,
-     "temp_c": -3.9,
-     "rh_pct": 42,
-     "min_rh_pct": 29
+     "time": "2026-12-25T09:00",
+     "sustained_mph": 21.3,
+     "gust_mph": 23.5,
+     "dir_deg": 96,
+     "temp_c": 9.6,
+     "rh_pct": 28,
+     "min_rh_pct": 5
     }
    }
   },
@@ -137,66 +137,19 @@
      "distance_mi": 26.8
     }
    ],
-   "narrative": "The 5-4 Fire in Inyo County, CA has burned 1,318 acres and is 0% contained. No structures are currently reported threatened, though Big Pine CDP (pop. 1,464) sits 11 miles away. Winds are expected to stay comparatively light over the next 24 hours (gusts near 17 mph), which should limit further wind-driven spread for now. This is a sustained, terrain-channeled wind regime \u2014 the setup our WindNinja terrain downscaling is built to resolve. Forecast wind (SW) is not currently aligned toward Big Pine CDP, the nearest community of size, 11 miles away.",
+   "narrative": "The 5-4 Fire in Inyo County, CA has burned 1,318 acres and is 0% contained. No structures are currently reported threatened, though Big Pine CDP (pop. 1,464) sits 11 miles away. Forecast conditions over the next 24 hours are critical for fire behavior: gusts to 36 mph with humidity dropping as low as 2%. A wind shift is expected during the window \u2014 the kind of transition that is hardest for a 3 km forecast model to time and place precisely. Forecast wind (SE) is not currently aligned toward Big Pine CDP, the nearest community of size, 11 miles away.",
    "wind": {
-    "threat_level": "BENIGN",
-    "mechanism": "SYNOPTIC_TERRAIN",
-    "windninja_applicability": "HIGH  - core use case; downscale the sustained flow",
+    "threat_level": "CRITICAL",
+    "mechanism": "PBL_TRANSIENT",
+    "windninja_applicability": "PARTIAL - snapshot before & after the shift; cannot model the transition",
     "peak": {
-     "time": "2026-12-24T23:00",
-     "sustained_mph": 7.3,
-     "gust_mph": 16.6,
-     "dir_deg": 215,
-     "temp_c": -0.6,
-     "rh_pct": 28,
-     "min_rh_pct": 27
-    }
-   }
-  },
-  {
-   "name": "Bench",
-   "state": "OR",
-   "county": "Jefferson",
-   "acres": 67237.77,
-   "pct_contained": 90,
-   "structures_threatened": 0,
-   "personnel": 5,
-   "lat": 44.63177799999999,
-   "lon": -121.35022199999999,
-   "mirrored": false,
-   "nearby_places": [
-    {
-     "n": "Madras city",
-     "st": "OR",
-     "pop": 7596,
-     "distance_mi": 9.6
-    },
-    {
-     "n": "Culver city",
-     "st": "OR",
-     "pop": 2211,
-     "distance_mi": 10.2
-    },
-    {
-     "n": "Warm Springs CDP",
-     "st": "OR",
-     "pop": 2446,
-     "distance_mi": 12.1
-    }
-   ],
-   "narrative": "The Bench Fire in Jefferson County, OR has burned 67,238 acres and is 90% contained. No structures are currently reported threatened, though Madras city (pop. 7,596) sits 10 miles away. 5 personnel are assigned. Winds are expected to stay comparatively light over the next 24 hours (gusts near 36 mph), which should limit further wind-driven spread for now. This is a sustained, terrain-channeled wind regime \u2014 the setup our WindNinja terrain downscaling is built to resolve. Forecast wind (S) is not currently aligned toward Madras city, the nearest community of size, 10 miles away.",
-   "wind": {
-    "threat_level": "BENIGN",
-    "mechanism": "SYNOPTIC_TERRAIN",
-    "windninja_applicability": "HIGH  - core use case; downscale the sustained flow",
-    "peak": {
-     "time": "2026-12-24T15:00",
-     "sustained_mph": 11.7,
-     "gust_mph": 36.5,
-     "dir_deg": 200,
-     "temp_c": 3.9,
-     "rh_pct": 80,
-     "min_rh_pct": 52
+     "time": "2026-12-25T03:00",
+     "sustained_mph": 24.0,
+     "gust_mph": 35.8,
+     "dir_deg": 121,
+     "temp_c": 8.0,
+     "rh_pct": 10,
+     "min_rh_pct": 2
     }
    }
   },
@@ -231,19 +184,19 @@
      "distance_mi": 23.1
     }
    ],
-   "narrative": "The Garda Falls Fire in Pierce County, WA has burned 400 acres and is 0% contained. No structures are currently reported threatened, though Buckley city (pop. 5,306) sits 22 miles away. Winds are expected to stay comparatively light over the next 24 hours (gusts near 63 mph), which should limit further wind-driven spread for now. This is a sustained, terrain-channeled wind regime \u2014 the setup our WindNinja terrain downscaling is built to resolve. Forecast wind (SW) is not currently aligned toward Buckley city, the nearest community of size, 22 miles away.",
+   "narrative": "The Garda Falls Fire in Pierce County, WA has burned 400 acres and is 0% contained. No structures are currently reported threatened, though Buckley city (pop. 5,306) sits 22 miles away. Forecast winds will be locally gusty (up to 38 mph, sustained near 20) with humidity as low as 24%. This is a sustained, terrain-channeled wind regime \u2014 the setup our WindNinja terrain downscaling is built to resolve. Forecast wind direction (SE, blowing toward the NW) favors pushing the fire toward Buckley city, 22 miles away.",
    "wind": {
-    "threat_level": "BENIGN",
+    "threat_level": "ELEVATED",
     "mechanism": "SYNOPTIC_TERRAIN",
     "windninja_applicability": "HIGH  - core use case; downscale the sustained flow",
     "peak": {
-     "time": "2026-12-24T03:00",
-     "sustained_mph": 29.5,
-     "gust_mph": 62.9,
-     "dir_deg": 219,
-     "temp_c": 1.0,
-     "rh_pct": 62,
-     "min_rh_pct": 52
+     "time": "2026-12-25T23:00",
+     "sustained_mph": 20.4,
+     "gust_mph": 38.0,
+     "dir_deg": 132,
+     "temp_c": -5.1,
+     "rh_pct": 48,
+     "min_rh_pct": 24
     }
    }
   },
@@ -278,19 +231,19 @@
      "distance_mi": 32.2
     }
    ],
-   "narrative": "The Route 2 Fire in Dewey County, SD has burned 270 acres and is 0% contained. Winds are expected to stay comparatively light over the next 24 hours (gusts near 33 mph), which should limit further wind-driven spread for now. This is a sustained, terrain-channeled wind regime \u2014 the setup our WindNinja terrain downscaling is built to resolve. Forecast wind (NW) is not currently aligned toward North Eagle Butte CDP, the nearest community of size, 21 miles away.",
+   "narrative": "The Route 2 Fire in Dewey County, SD has burned 270 acres and is 0% contained. Winds are expected to stay comparatively light over the next 24 hours (gusts near 34 mph), which should limit further wind-driven spread for now. This is a sustained, terrain-channeled wind regime \u2014 the setup our WindNinja terrain downscaling is built to resolve. Forecast wind (NW) is not currently aligned toward North Eagle Butte CDP, the nearest community of size, 21 miles away.",
    "wind": {
     "threat_level": "BENIGN",
     "mechanism": "SYNOPTIC_TERRAIN",
     "windninja_applicability": "HIGH  - core use case; downscale the sustained flow",
     "peak": {
-     "time": "2026-12-24T00:00",
-     "sustained_mph": 16.9,
-     "gust_mph": 33.3,
-     "dir_deg": 314,
-     "temp_c": -11.2,
-     "rh_pct": 69,
-     "min_rh_pct": 39
+     "time": "2026-12-25T12:00",
+     "sustained_mph": 17.8,
+     "gust_mph": 34.2,
+     "dir_deg": 293,
+     "temp_c": 9.8,
+     "rh_pct": 32,
+     "min_rh_pct": 30
     }
    }
   },
@@ -325,19 +278,19 @@
      "distance_mi": 17.2
     }
    ],
-   "narrative": "The Iao Fire in Franklin County, FL has burned 260 acres and is 0% contained. Winds are expected to stay comparatively light over the next 24 hours (gusts near 27 mph), which should limit further wind-driven spread for now. This is a sustained, terrain-channeled wind regime \u2014 the setup our WindNinja terrain downscaling is built to resolve. Forecast wind (N) is not currently aligned toward Wewahitchka city, the nearest community of size, 15 miles away.",
+   "narrative": "The Iao Fire in Franklin County, FL has burned 260 acres and is 0% contained. Winds are expected to stay comparatively light over the next 24 hours (gusts near 18 mph), which should limit further wind-driven spread for now. This is a sustained, terrain-channeled wind regime \u2014 the setup our WindNinja terrain downscaling is built to resolve. Forecast wind (NW) is not currently aligned toward Wewahitchka city, the nearest community of size, 15 miles away.",
    "wind": {
     "threat_level": "BENIGN",
     "mechanism": "SYNOPTIC_TERRAIN",
     "windninja_applicability": "HIGH  - core use case; downscale the sustained flow",
     "peak": {
-     "time": "2026-12-24T05:00",
-     "sustained_mph": 8.4,
-     "gust_mph": 26.6,
-     "dir_deg": 339,
-     "temp_c": 17.0,
-     "rh_pct": 83,
-     "min_rh_pct": 73
+     "time": "2026-12-25T04:00",
+     "sustained_mph": 7.5,
+     "gust_mph": 17.9,
+     "dir_deg": 331,
+     "temp_c": 3.0,
+     "rh_pct": 70,
+     "min_rh_pct": 29
     }
    }
   },
@@ -372,193 +325,222 @@
      "distance_mi": 21.8
     }
    ],
-   "narrative": "The West Fork Fire in Pierce County, WA has burned 310 acres and is 16% contained. No structures are currently reported threatened, though Buckley city (pop. 5,306) sits 21 miles away. Winds are expected to stay comparatively light over the next 24 hours (gusts near 63 mph), which should limit further wind-driven spread for now. This is a sustained, terrain-channeled wind regime \u2014 the setup our WindNinja terrain downscaling is built to resolve. Forecast wind (SW) is not currently aligned toward Buckley city, the nearest community of size, 21 miles away.",
+   "narrative": "The West Fork Fire in Pierce County, WA has burned 310 acres and is 16% contained. No structures are currently reported threatened, though Buckley city (pop. 5,306) sits 21 miles away. Forecast winds will be locally gusty (up to 38 mph, sustained near 20) with humidity as low as 24%. This is a sustained, terrain-channeled wind regime \u2014 the setup our WindNinja terrain downscaling is built to resolve. Forecast wind direction (SE, blowing toward the NW) favors pushing the fire toward Buckley city, 21 miles away.",
+   "wind": {
+    "threat_level": "ELEVATED",
+    "mechanism": "SYNOPTIC_TERRAIN",
+    "windninja_applicability": "HIGH  - core use case; downscale the sustained flow",
+    "peak": {
+     "time": "2026-12-25T23:00",
+     "sustained_mph": 20.4,
+     "gust_mph": 38.0,
+     "dir_deg": 132,
+     "temp_c": -5.6,
+     "rh_pct": 48,
+     "min_rh_pct": 24
+    }
+   }
+  },
+  {
+   "name": "Flint Rock Creek",
+   "state": "SD",
+   "county": "Ziebach",
+   "acres": 144,
+   "pct_contained": 0,
+   "structures_threatened": null,
+   "personnel": null,
+   "lat": 45.17818,
+   "lon": -101.90926,
+   "mirrored": false,
+   "nearby_places": [
+    {
+     "n": "North Eagle Butte CDP",
+     "st": "SD",
+     "pop": 1432,
+     "distance_mi": 34.8
+    },
+    {
+     "n": "Eagle Butte city",
+     "st": "SD",
+     "pop": 1492,
+     "distance_mi": 35.4
+    }
+   ],
+   "narrative": "The Flint Rock Creek Fire in Ziebach County, SD has burned 144 acres and is 0% contained. Winds are expected to stay comparatively light over the next 24 hours (gusts near 30 mph), which should limit further wind-driven spread for now. This is a sustained, terrain-channeled wind regime \u2014 the setup our WindNinja terrain downscaling is built to resolve. Forecast wind direction (NW, blowing toward the SE) favors pushing the fire toward North Eagle Butte CDP, 35 miles away.",
    "wind": {
     "threat_level": "BENIGN",
     "mechanism": "SYNOPTIC_TERRAIN",
     "windninja_applicability": "HIGH  - core use case; downscale the sustained flow",
     "peak": {
-     "time": "2026-12-24T03:00",
-     "sustained_mph": 29.5,
-     "gust_mph": 62.9,
-     "dir_deg": 219,
-     "temp_c": 0.6,
-     "rh_pct": 62,
-     "min_rh_pct": 52
+     "time": "2026-12-25T12:00",
+     "sustained_mph": 17.2,
+     "gust_mph": 30.0,
+     "dir_deg": 293,
+     "temp_c": 9.4,
+     "rh_pct": 33,
+     "min_rh_pct": 31
     }
    }
   }
  ],
  "new_ignitions": [
   {
-   "name": "324 White Bear",
+   "name": "Redwater Hill",
    "state": "SD",
-   "county": "Mellette",
-   "acres": 0.25,
+   "county": "Lawrence",
+   "acres": 18.6,
    "pct_contained": null,
-   "cause": "Undetermined (remarks required)",
-   "lat": 43.536018725716254,
-   "lon": -100.7416644996584,
+   "cause": null,
+   "lat": 44.5790571317869,
+   "lon": -103.86939350942937,
    "nearby_places": [
     {
-     "n": "Mission city",
+     "n": "North Spearfish CDP",
      "st": "SD",
-     "pop": 1380,
-     "distance_mi": 16.4
-    },
-    {
-     "n": "Rosebud CDP",
-     "st": "SD",
-     "pop": 1710,
-     "distance_mi": 20.9
-    }
-   ],
-   "narrative": "A new fire, the 324 White Bear Fire, was just discovered in Mellette County, SD within the last 24 hours. Currently 0.2 acres. It's 16 miles from Mission city (pop. 1,380). Cause: undetermined (remarks required). Too new for a full incident report or a structures-threatened count -- worth watching."
-  },
-  {
-   "name": "Lac-465858",
-   "state": "CA",
-   "county": "Los Angeles",
-   "acres": 0,
-   "pct_contained": null,
-   "cause": null,
-   "lat": 33.930674846298956,
-   "lon": -118.17684216610567,
-   "nearby_places": [
-    {
-     "n": "South Gate city",
-     "st": "CA",
-     "pop": 91836,
-     "distance_mi": 1.3
-    },
-    {
-     "n": "Lynwood city",
-     "st": "CA",
-     "pop": 65291,
-     "distance_mi": 1.5
-    },
-    {
-     "n": "Paramount city",
-     "st": "CA",
-     "pop": 52546,
-     "distance_mi": 2.3
-    }
-   ],
-   "narrative": "A new fire, the Lac-465858 Fire, was just discovered in Los Angeles County, CA within the last 24 hours. Size not yet reported. It's 1 miles from South Gate city (pop. 91,836). Too new for a full incident report or a structures-threatened count -- worth watching."
-  },
-  {
-   "name": "Lac-465979",
-   "state": "CA",
-   "county": "Los Angeles",
-   "acres": 0,
-   "pct_contained": null,
-   "cause": null,
-   "lat": 34.26773488974649,
-   "lon": -118.06932217563674,
-   "nearby_places": [
-    {
-     "n": "Altadena CDP",
-     "st": "CA",
-     "pop": 41921,
-     "distance_mi": 6.4
-    },
-    {
-     "n": "Sierra Madre city",
-     "st": "CA",
-     "pop": 11020,
-     "distance_mi": 6.9
-    },
-    {
-     "n": "Pasadena city",
-     "st": "CA",
-     "pop": 136462,
-     "distance_mi": 8.4
-    }
-   ],
-   "narrative": "A new fire, the Lac-465979 Fire, was just discovered in Los Angeles County, CA within the last 24 hours. Size not yet reported. It's 6 miles from Altadena CDP (pop. 41,921). Too new for a full incident report or a structures-threatened count -- worth watching."
-  },
-  {
-   "name": "Lac-466203",
-   "state": "CA",
-   "county": "Los Angeles",
-   "acres": 0,
-   "pct_contained": null,
-   "cause": null,
-   "lat": 33.93027484379446,
-   "lon": -118.22071217344073,
-   "nearby_places": [
-    {
-     "n": "Willowbrook CDP",
-     "st": "CA",
-     "pop": 21642,
-     "distance_mi": 1.1
-    },
-    {
-     "n": "Lynwood city",
-     "st": "CA",
-     "pop": 65291,
-     "distance_mi": 1.2
-    },
-    {
-     "n": "South Gate city",
-     "st": "CA",
-     "pop": 91836,
-     "distance_mi": 1.9
-    }
-   ],
-   "narrative": "A new fire, the Lac-466203 Fire, was just discovered in Los Angeles County, CA within the last 24 hours. Size not yet reported. It's 1 miles from Willowbrook CDP (pop. 21,642). Too new for a full incident report or a structures-threatened count -- worth watching."
-  },
-  {
-   "name": "I 15  S/ Glen Helen Pkwy Onrp",
-   "state": "CA",
-   "county": "San Bernardino",
-   "acres": 0.01,
-   "pct_contained": null,
-   "cause": null,
-   "lat": 34.197311919031655,
-   "lon": -117.41906405913261,
-   "nearby_places": [
-    {
-     "n": "Muscoy CDP",
-     "st": "CA",
-     "pop": 11402,
+     "pop": 2201,
      "distance_mi": 5.0
     },
     {
-     "n": "Rialto city",
-     "st": "CA",
-     "pop": 103866,
-     "distance_mi": 5.8
+     "n": "Belle Fourche city",
+     "st": "SD",
+     "pop": 5741,
+     "distance_mi": 5.9
     },
     {
-     "n": "Fontana city",
-     "st": "CA",
-     "pop": 211921,
-     "distance_mi": 6.6
+     "n": "Spearfish city",
+     "st": "SD",
+     "pop": 12551,
+     "distance_mi": 6.5
     }
    ],
-   "narrative": "A new fire, the I 15  S/ Glen Helen Pkwy Onrp Fire, was just discovered in San Bernardino County, CA within the last 24 hours. Currently 0.0 acres. It's 5 miles from Muscoy CDP (pop. 11,402). Too new for a full incident report or a structures-threatened count -- worth watching."
+   "narrative": "A new fire, the Redwater Hill Fire, was just discovered in Lawrence County, SD within the last 24 hours. Currently 18.6 acres. It's 5 miles from North Spearfish CDP (pop. 2,201). Too new for a full incident report or a structures-threatened count -- worth watching."
+  },
+  {
+   "name": "Carroll 600257",
+   "state": "AR",
+   "county": "Carroll",
+   "acres": 1,
+   "pct_contained": null,
+   "cause": null,
+   "lat": 36.3605196467192,
+   "lon": -93.74344569600161,
+   "nearby_places": [
+    {
+     "n": "Eureka Springs city",
+     "st": "AR",
+     "pop": 2269,
+     "distance_mi": 3.5
+    },
+    {
+     "n": "Holiday Island city",
+     "st": "AR",
+     "pop": 2405,
+     "distance_mi": 8.6
+    },
+    {
+     "n": "Berryville city",
+     "st": "AR",
+     "pop": 5715,
+     "distance_mi": 9.7
+    }
+   ],
+   "narrative": "A new fire, the Carroll 600257 Fire, was just discovered in Carroll County, AR within the last 24 hours. Currently 1.0 acres. It's 3 miles from Eureka Springs city (pop. 2,269). Too new for a full incident report or a structures-threatened count -- worth watching."
+  },
+  {
+   "name": "Lac-467816",
+   "state": "CA",
+   "county": "Los Angeles",
+   "acres": 0,
+   "pct_contained": null,
+   "cause": null,
+   "lat": 34.704084935109705,
+   "lon": -118.11256222002197,
+   "nearby_places": [
+    {
+     "n": "Lancaster city",
+     "st": "CA",
+     "pop": 170013,
+     "distance_mi": 3.6
+    },
+    {
+     "n": "Quartz Hill CDP",
+     "st": "CA",
+     "pop": 10968,
+     "distance_mi": 6.9
+    },
+    {
+     "n": "Palmdale city",
+     "st": "CA",
+     "pop": 165487,
+     "distance_mi": 7.8
+    }
+   ],
+   "narrative": "A new fire, the Lac-467816 Fire, was just discovered in Los Angeles County, CA within the last 24 hours. Size not yet reported. It's 4 miles from Lancaster city (pop. 170,013). Too new for a full incident report or a structures-threatened count -- worth watching."
+  },
+  {
+   "name": "Lac-467322",
+   "state": "CA",
+   "county": "Los Angeles",
+   "acres": 0,
+   "pct_contained": null,
+   "cause": null,
+   "lat": 34.5797249299207,
+   "lon": -117.96954218513103,
+   "nearby_places": [
+    {
+     "n": "Sun Village CDP",
+     "st": "CA",
+     "pop": 11009,
+     "distance_mi": 1.6
+    },
+    {
+     "n": "Littlerock CDP",
+     "st": "CA",
+     "pop": 1277,
+     "distance_mi": 3.8
+    },
+    {
+     "n": "Palmdale city",
+     "st": "CA",
+     "pop": 165487,
+     "distance_mi": 7.8
+    }
+   ],
+   "narrative": "A new fire, the Lac-467322 Fire, was just discovered in Los Angeles County, CA within the last 24 hours. Size not yet reported. It's 2 miles from Sun Village CDP (pop. 11,009). Too new for a full incident report or a structures-threatened count -- worth watching."
+  },
+  {
+   "name": "Lac-467489",
+   "state": "CA",
+   "county": "Los Angeles",
+   "acres": 0,
+   "pct_contained": null,
+   "cause": null,
+   "lat": 34.530084927191226,
+   "lon": -117.92278217296686,
+   "nearby_places": [
+    {
+     "n": "Sun Village CDP",
+     "st": "CA",
+     "pop": 11009,
+     "distance_mi": 2.8
+    },
+    {
+     "n": "Littlerock CDP",
+     "st": "CA",
+     "pop": 1277,
+     "distance_mi": 3.4
+    },
+    {
+     "n": "Lake Los Angeles CDP",
+     "st": "CA",
+     "pop": 13479,
+     "distance_mi": 7.6
+    }
+   ],
+   "narrative": "A new fire, the Lac-467489 Fire, was just discovered in Los Angeles County, CA within the last 24 hours. Size not yet reported. It's 3 miles from Sun Village CDP (pop. 11,009). Too new for a full incident report or a structures-threatened count -- worth watching."
   }
  ],
  "emerging_conditions": [
-  {
-   "lat": 31.4411,
-   "lon": -100.4505,
-   "states": [
-    "TX"
-   ],
-   "places": [
-    "San Angelo city",
-    "Kerrville city",
-    "Fredericksburg city",
-    "Kingsland CDP",
-    "Lakehills CDP",
-    "Brady city",
-    "Horseshoe Bay city",
-    "Llano city"
-   ],
-   "narrative": "A fire-weather pattern is developing over TX: San Angelo city, Kerrville city, Fredericksburg city, Kingsland CDP, and Lakehills CDP and 13 other communities sit under SPC's **Elevated** fire-weather category and NIFC's Significant Fire Potential outlook (days 2,3). USGS fire-danger models put the local large-fire/spread probability as high as 2% in spots. No fire has been reported yet, but the combination of dry fuels and elevated fire weather is exactly the kind that produces a fast-moving run if an ignition occurs."
-  },
   {
    "lat": 32.7933,
    "lon": -96.7665,
@@ -575,36 +557,43 @@
     "Denton city",
     "Carrollton city"
    ],
-   "narrative": "A fire-weather pattern is developing over TX: Dallas city, Fort Worth city, Arlington city, Plano city, and Frisco city and 21 other communities sit under SPC's **Elevated** fire-weather category and NIFC's Significant Fire Potential outlook (day 2). USGS fire-danger models put the local large-fire/spread probability as high as 0% in spots. No fire has been reported yet, but the combination of dry fuels and elevated fire weather is exactly the kind that produces a fast-moving run if an ignition occurs."
+   "narrative": "A fire-weather pattern is developing over TX: Dallas city, Fort Worth city, Arlington city, Plano city, and Frisco city and 24 other communities sit under SPC's **Elevated** fire-weather category and NIFC's Significant Fire Potential outlook (day 1). USGS fire-danger models put the local large-fire/spread probability as high as 0% in spots. No fire has been reported yet, but the combination of dry fuels and elevated fire weather is exactly the kind that produces a fast-moving run if an ignition occurs."
   },
   {
-   "lat": 32.4545,
-   "lon": -99.7381,
+   "lat": 31.4411,
+   "lon": -100.4505,
    "states": [
     "TX"
    ],
    "places": [
-    "Abilene city",
-    "Wichita Falls city",
+    "San Angelo city",
+    "Kerrville city",
+    "Fredericksburg city",
+    "Kingsland CDP",
+    "Lakehills CDP",
+    "Brady city",
+    "Horseshoe Bay city",
+    "Llano city"
+   ],
+   "narrative": "A fire-weather pattern is developing over TX: San Angelo city, Kerrville city, Fredericksburg city, Kingsland CDP, and Lakehills CDP and 13 other communities sit under SPC's **Elevated** fire-weather category and NIFC's Significant Fire Potential outlook (days 1,2). USGS fire-danger models put the local large-fire/spread probability as high as 2% in spots. No fire has been reported yet, but the combination of dry fuels and elevated fire weather is exactly the kind that produces a fast-moving run if an ignition occurs."
+  },
+  {
+   "lat": 32.2145,
+   "lon": -98.2199,
+   "states": [
+    "TX"
+   ],
+   "places": [
     "Stephenville city",
     "Brownwood city",
     "Mineral Wells city",
     "Comanche city",
     "Jacksboro city",
-    "Coleman city"
+    "Coleman city",
+    "Ballinger city",
+    "Dublin city"
    ],
-   "narrative": "A fire-weather pattern is developing over TX: Abilene city, Wichita Falls city, Stephenville city, Brownwood city, and Mineral Wells city and 10 other communities sit under SPC's **Elevated** fire-weather category and NIFC's Significant Fire Potential outlook (days 2,3). USGS fire-danger models put the local large-fire/spread probability as high as 1% in spots. No fire has been reported yet, but the combination of dry fuels and elevated fire weather is exactly the kind that produces a fast-moving run if an ignition occurs."
-  },
-  {
-   "lat": 32.0246,
-   "lon": -102.1135,
-   "states": [
-    "TX"
-   ],
-   "places": [
-    "Midland city"
-   ],
-   "narrative": "A fire-weather pattern is developing over TX: Midland city sits under SPC's **Elevated** fire-weather category. USGS fire-danger models put the local large-fire/spread probability as high as 2% in spots. No fire has been reported yet, but the combination of dry fuels and elevated fire weather is exactly the kind that produces a fast-moving run if an ignition occurs."
+   "narrative": "A fire-weather pattern is developing over TX: Stephenville city, Brownwood city, Mineral Wells city, Comanche city, and Jacksboro city and 8 other communities sit under SPC's **Elevated** fire-weather category and NIFC's Significant Fire Potential outlook (days 1,2). USGS fire-danger models put the local large-fire/spread probability as high as 1% in spots. No fire has been reported yet, but the combination of dry fuels and elevated fire weather is exactly the kind that produces a fast-moving run if an ignition occurs."
   }
  ]
 }
