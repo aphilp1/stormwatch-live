@@ -1,14 +1,42 @@
 {
- "generated_utc": "2026-12-29T20:58Z",
+ "generated_utc": "2026-12-30T20:27Z",
  "method_version": "2.0",
- "headline": "9 active wildfires are burning uncontained in the US today. The most serious is the Aspen Acres Fire in CO, threatening 100 structures.",
+ "headline": "9 active wildfires are burning uncontained in the US today. The most serious is the Kona Fire Fire in HI, threatening 562 structures.",
  "counts": {
   "active_uncontained_fires": 9,
   "trigger_regions": {},
   "emerging_candidates": 0,
-  "new_ignitions_24h": 7
+  "new_ignitions_24h": 11
  },
  "active_threats": [
+  {
+   "name": "Kona Fire",
+   "state": "HI",
+   "county": "Hawaii",
+   "acres": 450,
+   "pct_contained": 0,
+   "structures_threatened": 562,
+   "personnel": 189,
+   "lat": 19.711666700000002,
+   "lon": -156.0083333,
+   "mirrored": false,
+   "nearby_places": [],
+   "narrative": "The Kona Fire Fire in Hawaii County, HI has burned 450 acres and is 0% contained. NIFC's incident team reports **562 structures threatened**. 189 personnel are assigned. Winds are expected to stay comparatively light over the next 24 hours (gusts near 18 mph), which should limit further wind-driven spread for now. This is a sustained, terrain-channeled wind regime \u2014 the setup our WindNinja terrain downscaling is built to resolve.",
+   "wind": {
+    "threat_level": "BENIGN",
+    "mechanism": "SYNOPTIC_TERRAIN",
+    "windninja_applicability": "HIGH  - core use case; downscale the sustained flow",
+    "peak": {
+     "time": "2026-12-30T13:00",
+     "sustained_mph": 5.1,
+     "gust_mph": 18.1,
+     "dir_deg": 286,
+     "temp_c": 24.4,
+     "rh_pct": 62,
+     "min_rh_pct": 59
+    }
+   }
+  },
   {
    "name": "Aspen Acres",
    "state": "CO",
@@ -40,19 +68,19 @@
      "distance_mi": 25.7
     }
    ],
-   "narrative": "The Aspen Acres Fire in Custer County, CO has burned 103,070 acres and is 96% contained. NIFC's incident team reports **100 structures threatened**. 1 personnel are assigned. Forecast conditions over the next 24 hours are critical for fire behavior: gusts to 38 mph with humidity dropping as low as 4%. A wind shift is expected during the window \u2014 the kind of transition that is hardest for a 3 km forecast model to time and place precisely. Forecast wind (SW) is not currently aligned toward Colorado City CDP, the nearest community of size, 14 miles away.",
+   "narrative": "The Aspen Acres Fire in Custer County, CO has burned 103,070 acres and is 96% contained. NIFC's incident team reports **100 structures threatened**. 1 personnel are assigned. Forecast winds will be locally gusty (up to 31 mph, sustained near 19) with humidity as low as 11%. A wind shift is expected during the window \u2014 the kind of transition that is hardest for a 3 km forecast model to time and place precisely. Forecast wind direction (W, blowing toward the E) favors pushing the fire toward Colorado City CDP, 14 miles away.",
    "wind": {
-    "threat_level": "CRITICAL",
+    "threat_level": "ELEVATED",
     "mechanism": "PBL_TRANSIENT",
     "windninja_applicability": "PARTIAL - snapshot before & after the shift; cannot model the transition",
     "peak": {
-     "time": "2026-12-29T09:00",
-     "sustained_mph": 25.1,
-     "gust_mph": 37.8,
-     "dir_deg": 237,
-     "temp_c": 0.8,
-     "rh_pct": 8,
-     "min_rh_pct": 4
+     "time": "2026-12-30T12:00",
+     "sustained_mph": 19.0,
+     "gust_mph": 30.9,
+     "dir_deg": 263,
+     "temp_c": 6.2,
+     "rh_pct": 27,
+     "min_rh_pct": 11
     }
    }
   },
@@ -87,19 +115,19 @@
      "distance_mi": 18.3
     }
    ],
-   "narrative": "The Spring Hollow Fire in McIntosh County, OK has burned 384 acres and is 60% contained. NIFC's incident team reports **23 structures threatened**. 12 personnel are assigned. Winds are expected to stay comparatively light over the next 24 hours (gusts near 12 mph), which should limit further wind-driven spread for now. This is a sustained, terrain-channeled wind regime \u2014 the setup our WindNinja terrain downscaling is built to resolve. Forecast wind direction (SE, blowing toward the NW) favors pushing the fire toward Henryetta city, 9 miles away.",
+   "narrative": "The Spring Hollow Fire in McIntosh County, OK has burned 384 acres and is 60% contained. NIFC's incident team reports **23 structures threatened**. 12 personnel are assigned. Winds are expected to stay comparatively light over the next 24 hours (gusts near 23 mph), which should limit further wind-driven spread for now. This is a sustained, terrain-channeled wind regime \u2014 the setup our WindNinja terrain downscaling is built to resolve. Forecast wind direction (S, blowing toward the N) favors pushing the fire toward Henryetta city, 9 miles away.",
    "wind": {
     "threat_level": "BENIGN",
     "mechanism": "SYNOPTIC_TERRAIN",
     "windninja_applicability": "HIGH  - core use case; downscale the sustained flow",
     "peak": {
-     "time": "2026-12-29T20:00",
-     "sustained_mph": 6.8,
-     "gust_mph": 12.3,
-     "dir_deg": 140,
-     "temp_c": 6.8,
-     "rh_pct": 35,
-     "min_rh_pct": 25
+     "time": "2026-12-30T11:00",
+     "sustained_mph": 11.9,
+     "gust_mph": 23.3,
+     "dir_deg": 176,
+     "temp_c": 10.0,
+     "rh_pct": 45,
+     "min_rh_pct": 27
     }
    }
   },
@@ -134,19 +162,19 @@
      "distance_mi": 27.4
     }
    ],
-   "narrative": "The 5-3 Fire in Inyo County, CA has burned 1,964 acres and is 0% contained. No structures are currently reported threatened, though Big Pine CDP (pop. 1,464) sits 12 miles away. Winds are expected to stay comparatively light over the next 24 hours (gusts near 43 mph), which should limit further wind-driven spread for now. A wind shift is expected during the window \u2014 the kind of transition that is hardest for a 3 km forecast model to time and place precisely. Forecast wind direction (SE, blowing toward the NW) favors pushing the fire toward Big Pine CDP, 12 miles away.",
+   "narrative": "The 5-3 Fire in Inyo County, CA has burned 1,964 acres and is 0% contained. No structures are currently reported threatened, though Big Pine CDP (pop. 1,464) sits 12 miles away. Winds are expected to stay comparatively light over the next 24 hours (gusts near 54 mph), which should limit further wind-driven spread for now. A wind shift is expected during the window \u2014 the kind of transition that is hardest for a 3 km forecast model to time and place precisely. Forecast wind (SW) is not currently aligned toward Big Pine CDP, the nearest community of size, 12 miles away.",
    "wind": {
     "threat_level": "BENIGN",
     "mechanism": "PBL_TRANSIENT",
     "windninja_applicability": "PARTIAL - snapshot before & after the shift; cannot model the transition",
     "peak": {
-     "time": "2026-12-29T04:00",
-     "sustained_mph": 31.3,
-     "gust_mph": 43.4,
-     "dir_deg": 145,
-     "temp_c": 5.3,
-     "rh_pct": 39,
-     "min_rh_pct": 32
+     "time": "2026-12-30T00:00",
+     "sustained_mph": 29.7,
+     "gust_mph": 54.1,
+     "dir_deg": 232,
+     "temp_c": 9.0,
+     "rh_pct": 35,
+     "min_rh_pct": 35
     }
    }
   },
@@ -181,113 +209,19 @@
      "distance_mi": 26.8
     }
    ],
-   "narrative": "The 5-4 Fire in Inyo County, CA has burned 1,318 acres and is 0% contained. No structures are currently reported threatened, though Big Pine CDP (pop. 1,464) sits 11 miles away. Winds are expected to stay comparatively light over the next 24 hours (gusts near 41 mph), which should limit further wind-driven spread for now. This is a sustained, terrain-channeled wind regime \u2014 the setup our WindNinja terrain downscaling is built to resolve. Forecast wind direction (S, blowing toward the N) favors pushing the fire toward Big Pine CDP, 11 miles away.",
+   "narrative": "The 5-4 Fire in Inyo County, CA has burned 1,318 acres and is 0% contained. No structures are currently reported threatened, though Big Pine CDP (pop. 1,464) sits 11 miles away. Winds are expected to stay comparatively light over the next 24 hours (gusts near 40 mph), which should limit further wind-driven spread for now. A wind shift is expected during the window \u2014 the kind of transition that is hardest for a 3 km forecast model to time and place precisely. Forecast wind direction (S, blowing toward the N) favors pushing the fire toward Big Pine CDP, 11 miles away.",
    "wind": {
     "threat_level": "BENIGN",
-    "mechanism": "SYNOPTIC_TERRAIN",
-    "windninja_applicability": "HIGH  - core use case; downscale the sustained flow",
+    "mechanism": "PBL_TRANSIENT",
+    "windninja_applicability": "PARTIAL - snapshot before & after the shift; cannot model the transition",
     "peak": {
-     "time": "2026-12-29T17:00",
-     "sustained_mph": 25.1,
-     "gust_mph": 40.9,
-     "dir_deg": 188,
-     "temp_c": 8.7,
-     "rh_pct": 46,
-     "min_rh_pct": 33
-    }
-   }
-  },
-  {
-   "name": "Bench",
-   "state": "OR",
-   "county": "Jefferson",
-   "acres": 67237.77,
-   "pct_contained": 96,
-   "structures_threatened": 0,
-   "personnel": 5,
-   "lat": 44.63177799999999,
-   "lon": -121.35022199999999,
-   "mirrored": false,
-   "nearby_places": [
-    {
-     "n": "Madras city",
-     "st": "OR",
-     "pop": 7596,
-     "distance_mi": 9.6
-    },
-    {
-     "n": "Culver city",
-     "st": "OR",
-     "pop": 2211,
-     "distance_mi": 10.2
-    },
-    {
-     "n": "Warm Springs CDP",
-     "st": "OR",
-     "pop": 2446,
-     "distance_mi": 12.1
-    }
-   ],
-   "narrative": "The Bench Fire in Jefferson County, OR has burned 67,238 acres and is 96% contained. No structures are currently reported threatened, though Madras city (pop. 7,596) sits 10 miles away. 5 personnel are assigned. Winds are expected to stay comparatively light over the next 24 hours (gusts near 45 mph), which should limit further wind-driven spread for now. This is a sustained, terrain-channeled wind regime \u2014 the setup our WindNinja terrain downscaling is built to resolve. Forecast wind (S) is not currently aligned toward Madras city, the nearest community of size, 10 miles away.",
-   "wind": {
-    "threat_level": "BENIGN",
-    "mechanism": "SYNOPTIC_TERRAIN",
-    "windninja_applicability": "HIGH  - core use case; downscale the sustained flow",
-    "peak": {
-     "time": "2026-12-29T14:00",
-     "sustained_mph": 24.1,
-     "gust_mph": 45.0,
-     "dir_deg": 175,
-     "temp_c": 6.1,
-     "rh_pct": 67,
-     "min_rh_pct": 60
-    }
-   }
-  },
-  {
-   "name": "Iao",
-   "state": "FL",
-   "county": "Franklin",
-   "acres": 260,
-   "pct_contained": 0,
-   "structures_threatened": null,
-   "personnel": null,
-   "lat": 29.973999999999997,
-   "lon": -85.003067,
-   "mirrored": false,
-   "nearby_places": [
-    {
-     "n": "Wewahitchka city",
-     "st": "FL",
-     "pop": 1904,
-     "distance_mi": 15.4
-    },
-    {
-     "n": "Apalachicola city",
-     "st": "FL",
-     "pop": 2304,
-     "distance_mi": 17.0
-    },
-    {
-     "n": "Eastpoint CDP",
-     "st": "FL",
-     "pop": 2602,
-     "distance_mi": 17.2
-    }
-   ],
-   "narrative": "The Iao Fire in Franklin County, FL has burned 260 acres and is 0% contained. Winds are expected to stay comparatively light over the next 24 hours (gusts near 17 mph), which should limit further wind-driven spread for now. This is a sustained, terrain-channeled wind regime \u2014 the setup our WindNinja terrain downscaling is built to resolve. Forecast wind (NW) is not currently aligned toward Wewahitchka city, the nearest community of size, 15 miles away.",
-   "wind": {
-    "threat_level": "BENIGN",
-    "mechanism": "SYNOPTIC_TERRAIN",
-    "windninja_applicability": "HIGH  - core use case; downscale the sustained flow",
-    "peak": {
-     "time": "2026-12-29T12:00",
-     "sustained_mph": 9.2,
-     "gust_mph": 17.4,
-     "dir_deg": 319,
-     "temp_c": 12.7,
-     "rh_pct": 44,
-     "min_rh_pct": 42
+     "time": "2026-12-30T05:00",
+     "sustained_mph": 20.1,
+     "gust_mph": 39.6,
+     "dir_deg": 182,
+     "temp_c": 6.7,
+     "rh_pct": 55,
+     "min_rh_pct": 50
     }
    }
   },
@@ -322,19 +256,66 @@
      "distance_mi": 20.4
     }
    ],
-   "narrative": "The Capture Fire in Osage County, OK has burned 115 acres and is 0% contained. Winds are expected to stay comparatively light over the next 24 hours (gusts near 18 mph), which should limit further wind-driven spread for now. This is a sustained, terrain-channeled wind regime \u2014 the setup our WindNinja terrain downscaling is built to resolve. Forecast wind (S) is not currently aligned toward Fairfax town, the nearest community of size, 15 miles away.",
+   "narrative": "The Capture Fire in Osage County, OK has burned 115 acres and is 0% contained. Winds are expected to stay comparatively light over the next 24 hours (gusts near 34 mph), which should limit further wind-driven spread for now. This is a sustained, terrain-channeled wind regime \u2014 the setup our WindNinja terrain downscaling is built to resolve. Forecast wind (S) is not currently aligned toward Fairfax town, the nearest community of size, 15 miles away.",
    "wind": {
     "threat_level": "BENIGN",
     "mechanism": "SYNOPTIC_TERRAIN",
     "windninja_applicability": "HIGH  - core use case; downscale the sustained flow",
     "peak": {
-     "time": "2026-12-29T20:00",
-     "sustained_mph": 7.6,
-     "gust_mph": 17.9,
-     "dir_deg": 162,
-     "temp_c": 3.9,
-     "rh_pct": 55,
-     "min_rh_pct": 44
+     "time": "2026-12-30T11:00",
+     "sustained_mph": 15.9,
+     "gust_mph": 33.8,
+     "dir_deg": 186,
+     "temp_c": 8.8,
+     "rh_pct": 52,
+     "min_rh_pct": 39
+    }
+   }
+  },
+  {
+   "name": "0694 Crescent Butte (Wr Inc)",
+   "state": "OR",
+   "county": "Klamath",
+   "acres": 113,
+   "pct_contained": 0,
+   "structures_threatened": null,
+   "personnel": null,
+   "lat": 43.46255,
+   "lon": -121.66913299999999,
+   "mirrored": false,
+   "nearby_places": [
+    {
+     "n": "La Pine city",
+     "st": "OR",
+     "pop": 2510,
+     "distance_mi": 18.0
+    },
+    {
+     "n": "Three Rivers CDP",
+     "st": "OR",
+     "pop": 3966,
+     "distance_mi": 27.8
+    },
+    {
+     "n": "Sunriver CDP",
+     "st": "OR",
+     "pop": 1429,
+     "distance_mi": 31.3
+    }
+   ],
+   "narrative": "The 0694 Crescent Butte (Wr Inc) Fire in Klamath County, OR has burned 113 acres and is 0% contained. Winds are expected to stay comparatively light over the next 24 hours (gusts near 31 mph), which should limit further wind-driven spread for now. This is a sustained, terrain-channeled wind regime \u2014 the setup our WindNinja terrain downscaling is built to resolve. Forecast wind direction (SW, blowing toward the NE) favors pushing the fire toward La Pine city, 18 miles away.",
+   "wind": {
+    "threat_level": "BENIGN",
+    "mechanism": "SYNOPTIC_TERRAIN",
+    "windninja_applicability": "HIGH  - core use case; downscale the sustained flow",
+    "peak": {
+     "time": "2026-12-30T15:00",
+     "sustained_mph": 13.2,
+     "gust_mph": 31.1,
+     "dir_deg": 229,
+     "temp_c": -2.3,
+     "rh_pct": 74,
+     "min_rh_pct": 69
     }
    }
   },
@@ -369,54 +350,54 @@
      "distance_mi": 15.7
     }
    ],
-   "narrative": "The Bee Haven (2) (24-06) Fire in Hamilton County, FL has burned 2,060 acres and is 90% contained. 41 personnel are assigned. Winds are expected to stay comparatively light over the next 24 hours (gusts near 21 mph), which should limit further wind-driven spread for now. This is a sustained, terrain-channeled wind regime \u2014 the setup our WindNinja terrain downscaling is built to resolve. Forecast wind (W) is not currently aligned toward Jasper city, the nearest community of size, 5 miles away.",
+   "narrative": "The Bee Haven (2) (24-06) Fire in Hamilton County, FL has burned 2,060 acres and is 90% contained. 41 personnel are assigned. Winds are expected to stay comparatively light over the next 24 hours (gusts near 13 mph), which should limit further wind-driven spread for now. This is a sustained, terrain-channeled wind regime \u2014 the setup our WindNinja terrain downscaling is built to resolve. Forecast wind (N) is not currently aligned toward Jasper city, the nearest community of size, 5 miles away.",
    "wind": {
     "threat_level": "BENIGN",
     "mechanism": "SYNOPTIC_TERRAIN",
     "windninja_applicability": "HIGH  - core use case; downscale the sustained flow",
     "peak": {
-     "time": "2026-12-29T14:00",
-     "sustained_mph": 10.2,
-     "gust_mph": 21.3,
-     "dir_deg": 288,
-     "temp_c": 14.5,
-     "rh_pct": 35,
-     "min_rh_pct": 35
+     "time": "2026-12-30T23:00",
+     "sustained_mph": 5.1,
+     "gust_mph": 13.2,
+     "dir_deg": 354,
+     "temp_c": 4.0,
+     "rh_pct": 75,
+     "min_rh_pct": 45
     }
    }
   }
  ],
  "new_ignitions": [
   {
-   "name": "Union 380",
-   "state": "AR",
-   "county": "Union",
-   "acres": 10,
-   "pct_contained": null,
-   "cause": "Undetermined (remarks required)",
-   "lat": 33.29280411234819,
-   "lon": -92.66154035916287,
+   "name": "Red River 0639",
+   "state": "TX",
+   "county": "Red River",
+   "acres": 6,
+   "pct_contained": 100,
+   "cause": "Debris and open burning",
+   "lat": 33.47808695821508,
+   "lon": -94.77016104636,
    "nearby_places": [
     {
-     "n": "El Dorado city",
-     "st": "AR",
-     "pop": 17382,
-     "distance_mi": 5.1
+     "n": "De Kalb city",
+     "st": "TX",
+     "pop": 1702,
+     "distance_mi": 9.1
     },
     {
-     "n": "Smackover city",
-     "st": "AR",
-     "pop": 2137,
-     "distance_mi": 6.3
+     "n": "Clarksville city",
+     "st": "TX",
+     "pop": 2864,
+     "distance_mi": 18.9
     },
     {
-     "n": "Hampton city",
-     "st": "AR",
-     "pop": 1185,
-     "distance_mi": 20.1
+     "n": "Naples city",
+     "st": "TX",
+     "pop": 1337,
+     "distance_mi": 19.8
     }
    ],
-   "narrative": "A new fire, the Union 380 Fire, was just discovered in Union County, AR within the last 24 hours. Currently 10.0 acres. It's 5 miles from El Dorado city (pop. 17,382). Cause: undetermined (remarks required). Too new for a full incident report or a structures-threatened count -- worth watching."
+   "narrative": "A new fire, the Red River 0639 Fire, was just discovered in Red River County, TX within the last 24 hours. Currently 6.0 acres, 100% contained. It's 9 miles from De Kalb city (pop. 1,702). Cause: debris and open burning. Too new for a full incident report or a structures-threatened count -- worth watching."
   },
   {
    "name": "Christmas Patch",
@@ -450,97 +431,97 @@
    "narrative": "A new fire, the Christmas Patch Fire, was just discovered in Escambia County, AL within the last 24 hours. Currently 1.2 acres. It's 20 miles from Andalusia city (pop. 8,841). Too new for a full incident report or a structures-threatened count -- worth watching."
   },
   {
-   "name": "Miller 381",
-   "state": "AR",
-   "county": "Miller",
+   "name": "Ra 11 Elmore Co",
+   "state": "ID",
+   "county": "Elmore",
    "acres": 1,
    "pct_contained": null,
    "cause": null,
-   "lat": 33.25735904356202,
-   "lon": -93.88787946188553,
+   "lat": 43.302481950159574,
+   "lon": -115.95329291265014,
    "nearby_places": [
     {
-     "n": "Genoa CDP",
-     "st": "AR",
-     "pop": 1008,
-     "distance_mi": 8.3
+     "n": "Mountain Home city",
+     "st": "ID",
+     "pop": 16265,
+     "distance_mi": 17.5
     },
     {
-     "n": "Texarkana city",
-     "st": "AR",
-     "pop": 29343,
-     "distance_mi": 13.6
+     "n": "Mountain Home AFB CDP",
+     "st": "ID",
+     "pop": 3198,
+     "distance_mi": 18.0
     },
     {
-     "n": "Queen City city",
-     "st": "TX",
-     "pop": 1403,
-     "distance_mi": 17.0
+     "n": "Boise City city",
+     "st": "ID",
+     "pop": 235701,
+     "distance_mi": 24.9
     }
    ],
-   "narrative": "A new fire, the Miller 381 Fire, was just discovered in Miller County, AR within the last 24 hours. Currently 1.0 acres. It's 8 miles from Genoa CDP (pop. 1,008). Too new for a full incident report or a structures-threatened count -- worth watching."
+   "narrative": "A new fire, the Ra 11 Elmore Co Fire, was just discovered in Elmore County, ID within the last 24 hours. Currently 1.0 acres. It's 17 miles from Mountain Home city (pop. 16,265). Too new for a full incident report or a structures-threatened count -- worth watching."
   },
   {
-   "name": "Parade",
-   "state": "LA",
-   "county": "Rapides",
-   "acres": 0.5,
+   "name": "Garland 341",
+   "state": "AR",
+   "county": "Garland",
+   "acres": 1,
    "pct_contained": null,
    "cause": null,
-   "lat": 31.424655646257378,
-   "lon": -92.36536529777605,
+   "lat": 34.59299223501771,
+   "lon": -93.13485283716216,
    "nearby_places": [
     {
-     "n": "Ball town",
-     "st": "LA",
-     "pop": 3900,
-     "distance_mi": 2.6
-    },
-    {
-     "n": "Pineville city",
-     "st": "LA",
-     "pop": 14268,
+     "n": "Piney CDP",
+     "st": "AR",
+     "pop": 4485,
      "distance_mi": 6.2
     },
     {
-     "n": "Alexandria city",
-     "st": "LA",
-     "pop": 44566,
-     "distance_mi": 11.0
+     "n": "Hot Springs city",
+     "st": "AR",
+     "pop": 38023,
+     "distance_mi": 8.6
+    },
+    {
+     "n": "Rockwell CDP",
+     "st": "AR",
+     "pop": 3921,
+     "distance_mi": 8.9
     }
    ],
-   "narrative": "A new fire, the Parade Fire, was just discovered in Rapides County, LA within the last 24 hours. Currently 0.5 acres. It's 3 miles from Ball town (pop. 3,900). Too new for a full incident report or a structures-threatened count -- worth watching."
+   "narrative": "A new fire, the Garland 341 Fire, was just discovered in Garland County, AR within the last 24 hours. Currently 1.0 acres. It's 6 miles from Piney CDP (pop. 4,485). Too new for a full incident report or a structures-threatened count -- worth watching."
   },
   {
-   "name": "0966 Sixth Street",
-   "state": "OR",
-   "county": "Deschutes",
-   "acres": 0.25,
+   "name": "Hot Spring 340",
+   "state": "AR",
+   "county": "Hot Spring",
+   "acres": 1,
    "pct_contained": null,
    "cause": null,
-   "lat": 43.66467245890717,
-   "lon": -121.56081394681861,
+   "lat": 34.317266700404936,
+   "lon": -93.17119890870974,
    "nearby_places": [
     {
-     "n": "La Pine city",
-     "st": "OR",
-     "pop": 2510,
-     "distance_mi": 4.1
+     "n": "Lake Hamilton CDP",
+     "st": "AR",
+     "pop": 1912,
+     "distance_mi": 9.5
     },
     {
-     "n": "Three Rivers CDP",
-     "st": "OR",
-     "pop": 3966,
-     "distance_mi": 12.8
+     "n": "Rockwell CDP",
+     "st": "AR",
+     "pop": 3921,
+     "distance_mi": 10.4
     },
     {
-     "n": "Sunriver CDP",
-     "st": "OR",
-     "pop": 1429,
-     "distance_mi": 16.3
+     "n": "Piney CDP",
+     "st": "AR",
+     "pop": 4485,
+     "distance_mi": 12.9
     }
    ],
-   "narrative": "A new fire, the 0966 Sixth Street Fire, was just discovered in Deschutes County, OR within the last 24 hours. Currently 0.2 acres. It's 4 miles from La Pine city (pop. 2,510). Too new for a full incident report or a structures-threatened count -- worth watching."
+   "narrative": "A new fire, the Hot Spring 340 Fire, was just discovered in Hot Spring County, AR within the last 24 hours. Currently 1.0 acres. It's 9 miles from Lake Hamilton CDP (pop. 1,912). Too new for a full incident report or a structures-threatened count -- worth watching."
   }
  ],
  "emerging_conditions": []
